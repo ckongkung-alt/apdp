@@ -1,0 +1,15 @@
+address,size,name,namespace,reason
+00023e34,312,handleTapGesture:,PPEnterKeyView,license-key-auth-pattern
+000241e4,1588,pp_15962c1b92afff521e9bed,PPEnterKeyView,license-key-auth-pattern
+00024c84,472,dismiss,PPEnterKeyView,license-key-auth-pattern
+0002feb8,312,pp_d7cabb4e6fad038dc35e8f:,PPGlassEnterKeyView,license-key-auth-pattern
+00030320,744,pp_15962c1b92afff521e9bed,PPGlassEnterKeyView,license-key-auth-pattern
+00030704,472,dismiss,PPGlassEnterKeyView,license-key-auth-pattern
+0013d0f0,564,handleTap:,SCLAlertView,key-entry-ui-pattern
+0013dd10,448,textFieldShouldReturn:,SCLAlertView,key-entry-ui-pattern
+0013e964,304,FUN_0013e964,Global,key-entry-ui-pattern
+0013ea94,156,FUN_0013ea94,Global,key-entry-ui-pattern
+0014391c,12,sclPPEnterKeyMode,SCLAlertView,license-key-auth-pattern
+00143928,12,setSclPPEnterKeyMode:,SCLAlertView,license-key-auth-pattern
+0014d2d4,56,sclPPPrepareEnterKeyMode,SCLAlertView,license-key-auth-pattern
+0014fce0,172,FUN_0014fce0,Global,key-entry-ui-pattern

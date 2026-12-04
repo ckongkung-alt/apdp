@@ -1,0 +1,37 @@
+group,rank,symbol,address,file,size,score,confidence,evidence
+Aimbot,1,FUN_0034dd94,0x0034dd94,src/objc/FUN_0034dd94_0034dd94.c,1236,60.0,high,ENABLE AIMBOT; AIM SKILL 1/2/3; Show Aim Button; ##enable-aimbot; ##enable-aimbot-animation; caller drawInMTKView:
+Aimbot,2,+[ImGuiDrawView LuuChucNang],0x0033ee2c,src/objc/ImGuiDrawView_cls_LuuChucNang_0033ee2c.c,4240,53.0,high,"keys AimSkill, AimSkill1-3, AimType, DoLechAim, AimLine Red/Green/Blue/Alpha; persisted via SaveSetting"
+Aimbot,3,FUN_0034e2b4,0x0034e2b4,src/objc/FUN_0034e2b4_0034e2b4.c,548,17.0,medium,Aim Line Color; ##aim-line-color; ##aim-line-color-picker; ##color; called by FUN_0034dd94
+ESP,1,+[ImGuiDrawView LuuChucNang],0x0033ee2c,src/objc/ImGuiDrawView_cls_LuuChucNang_0033ee2c.c,4240,57.0,high,"keys ESPEnable, PlayerLine, PlayerBox, PlayerHeal, PlayerName, PlayerDistance, PlayerAlert, ShowIconBT, Circle3D"
+ESP,2,-[ImGuiDrawView drawInMTKView:],0x00343c30,src/objc/ImGuiDrawView_drawInMTKView__00343c30.c,10120,53.0,high,"labels Enable ESP, Show Lines/Boxes/Health/IconHero/Distance, 3D Circle, Show Alert, Show Cooldown, Show Minimap"
+ESP,3,FUN_00352700,0x00352700,src/objc/FUN_00352700_00352700.c,1252,4.5,low,label Show Cooldown only; weak cooldown-ESP overlap with HackMap
+Skin unlock,1,-[ImGuiDrawView drawInMTKView:],0x00343c30,src/objc/ImGuiDrawView_drawInMTKView__00343c30.c,10120,42.5,high,"labels Unlock Skins, Unlock Evo 5, Full Skin; SKIN tab controls"
+Skin unlock,2,+[ImGuiDrawView LuuChucNang],0x0033ee2c,src/objc/ImGuiDrawView_cls_LuuChucNang_0033ee2c.c,4240,36.0,high,"keys Unlockskin, UnlockEvo5, FullSkin"
+Skin unlock,3,FUN_0034cd04,0x0034cd04,src/objc/FUN_0034cd04_0034cd04.c,1436,32.5,high,"labels Kill Notification Skin, Button Skin, Minion Skin; skin names Mail of Pain, Stealth Crossbow; remote JSONs per 04-network.md §3.1"
+Hero macros,1,-[ImGuiDrawView drawInMTKView:],0x00343c30,src/objc/ImGuiDrawView_drawInMTKView__00343c30.c,10120,141.0,high,"labels Auto Florentino/Thorne/Wukong/Lauriel/Biron/Billow/Zata/Yue, Auto Skill 1/3, combo/ammunition"
+Hero macros,2,+[ImGuiDrawView LuuChucNang],0x0033ee2c,src/objc/ImGuiDrawView_cls_LuuChucNang_0033ee2c.c,4240,133.0,high,"keys autoWukong/Lauriel/Biron/Billow/Zata/YueEnabled, FlorentinoSkill1/3, ThorneBulletCombo, autoflo"
+Hero macros,3,-[ImGuiDrawView initImageTexture:],0x0032f2e4,src/objc/ImGuiDrawView_initImageTexture__0032f2e4.c,4468,27.0,medium,"hero texture keys Thorne, Wukong, Lauriel, Biron, Billow, zata, Florentino"
+HackMap/info,1,+[ImGuiDrawView LuuChucNang],0x0033ee2c,src/objc/ImGuiDrawView_cls_LuuChucNang_0033ee2c.c,4240,41.0,high,"keys HackMap, ShowHistory, ShowTimeCD, ShowMinimap, ShowSkillEland"
+HackMap/info,2,FUN_00352700,0x00352700,src/objc/FUN_00352700_00352700.c,1252,36.0,high,"labels Hack Map, Show Cooldown, Show Profile, Show History; HOME banner"
+HackMap/info,3,-[ImGuiDrawView drawInMTKView:],0x00343c30,src/objc/ImGuiDrawView_drawInMTKView__00343c30.c,10120,20.5,medium,"labels Show Minimap, Show Cooldown, Show S2 Eland; ##cooldown-icon-offset"
+AutoWin/bug-skill,1,+[ImGuiDrawView LuuChucNang],0x0033ee2c,src/objc/ImGuiDrawView_cls_LuuChucNang_0033ee2c.c,4240,33.5,high,"keys AutoWin, BugSkill"
+AutoWin/bug-skill,2,FUN_00352700,0x00352700,src/objc/FUN_00352700_00352700.c,1252,33.5,high,"labels Auto Win, Bug Skill; HOME panel"
+Economy,1,-[ImGuiDrawView drawInMTKView:],0x00343c30,src/objc/ImGuiDrawView_drawInMTKView__00343c30.c,10120,39.0,high,"labels Buy & Sell Item, Full slot, Auto Ammunition, Combo 1/2 Ammunition"
+Economy,2,+[ImGuiDrawView LuuChucNang],0x0033ee2c,src/objc/ImGuiDrawView_cls_LuuChucNang_0033ee2c.c,4240,23.5,high,"keys SellItemInBackPack, muaitem, fullslot"
+Economy,3,FUN_00352700,0x00352700,src/objc/FUN_00352700_00352700.c,1252,20.0,high,label Sell Inventory
+Chat/rename,1,FUN_00352700,0x00352700,src/objc/FUN_00352700_00352700.c,1252,33.0,high,"labels Chat Spam, Rename Long"
+Chat/rename,2,+[ImGuiDrawView LuuChucNang],0x0033ee2c,src/objc/ImGuiDrawView_cls_LuuChucNang_0033ee2c.c,4240,19.5,high,"keys Spamchat, DoiTenDai (rename)"
+Camera/speed,1,FUN_00352700,0x00352700,src/objc/FUN_00352700_00352700.c,1252,18.5,high,"labels ##camera-home, Camera, Distance; ""Camera hook unavailable..."" message"
+Camera/speed,2,+[ImGuiDrawView LuuChucNang],0x0033ee2c,src/objc/ImGuiDrawView_cls_LuuChucNang_0033ee2c.c,4240,17.5,medium,"keys Cameras, Maxscale, KhoangCach (distance)"
+Auto heal/punish,1,-[ImGuiDrawView drawInMTKView:],0x00343c30,src/objc/ImGuiDrawView_drawInMTKView__00343c30.c,10120,91.0,high,"labels Auto Punish, Auto Execute, Auto Frost, Auto Heal, Auto Recovery; ##execute-hp/##frost-hp/##heal-hp/##recovery-hp"
+Auto heal/punish,2,+[ImGuiDrawView LuuChucNang],0x0033ee2c,src/objc/ImGuiDrawView_cls_LuuChucNang_0033ee2c.c,4240,67.0,high,"keys AutoHeal, AutoRecovery, AutoPhuTro, AutoBocPha, AutoTrungTri, MyHP, EnemyHP, hphm, hpcc"
+Auto heal/punish,3,-[ImGuiDrawView syncFloatingControls],0x0034228c,src/objc/ImGuiDrawView_syncFloatingControls_0034228c.c,608,3.5,low,selector savagewizardPunishButton; floating Punish button sync only; weak
+UI/floating menu,1,-[AOVLOAD handleSingleTap],0x002acc60,src/objc/AOVLOAD_handleSingleTap_002acc60.c,1356,41.0,high,header hits showMenu/hideMenu/menuCapsule*; opens/closes overlay on capsule tap
+UI/floating menu,2,-[AOVLOAD setupIconView],0x002aa324,src/objc/AOVLOAD_setupIconView_002aa324.c,5112,33.5,high,"menuCapsule* keyword hits; builds floating capsule icon (5,112 B)"
+UI/floating menu,3,-[AOVLOAD refreshMenuCapsule],0x002abf04,src/objc/AOVLOAD_refreshMenuCapsule_002abf04.c,1208,22.5,high,menuCapsuleLabel/Open; refreshes capsule state
+Settings persistence,1,+[ImGuiDrawView LuuChucNang],0x0033ee2c,src/objc/ImGuiDrawView_cls_LuuChucNang_0033ee2c.c,4240,21.0,high,LuuChucNang persists 74 keys via SaveSetting saveBool/saveInt/saveFloat:forKey:
+Settings persistence,2,+[ImGuiDrawView LoadChucNang],0x0033fff4,src/objc/ImGuiDrawView_cls_LoadChucNang_0033fff4.c,40,17.0,medium,LoadChucNang loads persisted feature flags (40 B trampoline)
+Settings persistence,3,-[SaveSetting saveValue:forKey:],0x002b0e94,src/objc/SaveSetting_saveValue_forKey__002b0e94.c,504,14.5,medium,SaveSetting core value writer used by saveBool/saveInt/saveFloat
+Metal/ImGui backend,1,-[MetalContext setupRenderState:commandBuffer:commandEncoder:renderPipelineState:vertexBuffer:vertexBufferOffset:],0x0031ca38,src/objc/MetalContext_setupRenderState_commandBuffer_commandEncoder_renderPipelineState_vertexBuffer_vertexBu_0031ca38.c,540,29.0,high,selector setupRenderState:commandBuffer:commandEncoder:renderPipelineState:vertexBuffer:vertexBufferOffset:
+Metal/ImGui backend,2,-[MetalContext renderDrawData:commandBuffer:commandEncoder:],0x0031cc9c,src/objc/MetalContext_renderDrawData_commandBuffer_commandEncoder__0031cc9c.c,1408,24.5,high,selector renderDrawData:commandBuffer:commandEncoder:
+Metal/ImGui backend,3,-[MetalContext _renderPipelineStateForFramebufferDescriptor:device:],0x0031beec,src/objc/MetalContext__renderPipelineStateForFramebufferDescriptor_device__0031beec.c,2368,24.0,high,selector _renderPipelineStateForFramebufferDescriptor:device:

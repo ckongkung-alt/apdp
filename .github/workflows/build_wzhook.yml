@@ -1,0 +1,28 @@
+name: Build WZHook.dylib
+
+on:
+  push:
+    paths:
+      - 'src/wzhook/**'
+      - '.github/workflows/build_wzhook.yml'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode.app
+
+      - name: Build WZHook.dylib
+        run: bash scripts/build_wzhook.sh
+
+      - name: Upload WZHook.dylib
+        uses: actions/upload-artifact@v4
+        with:
+          name: WZHook-dylib
+          path: work/WZHook.dylib
+          if-no-files-found: error

@@ -1,0 +1,17 @@
+/* -[MetalBuffer setBuffer:]  @ 0031aea4
+ * imp from __objc_methname relative method list
+ * size=12 callers=
+ * ghidra headless static decompilation */
+
+
+/* WARNING: Function: _objc_storeStrong replaced with injection: _objc_store_fixup */
+/* Function Stack Size: 0x18 bytes */
+
+void MetalBuffer::setBuffer_(ID param_1,SEL param_2,ID param_3)
+
+{
+  *(ID *)(param_1 + 8) = param_3;
+  return;
+}
+
+

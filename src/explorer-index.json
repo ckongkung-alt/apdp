@@ -1,0 +1,5805 @@
+{
+  "schema": 1,
+  "title": "SAVAGEWIZARD decompiled source explorer",
+  "generator": "tools/build_explorer.py",
+  "inputs": {
+    "functions": "src/index/function-index.csv",
+    "menuFunctions": "src/index/menu-functions.csv",
+    "withheldSymbols": "src/index/withheld-symbols.csv",
+    "classHeader": "src/objc/AWSS3-classes.h",
+    "sourceDir": "src/objc"
+  },
+  "counts": {
+    "functions": 282,
+    "classes": 22,
+    "menuIndexed": 253,
+    "withheldExcluded": 14,
+    "sourceBytes": 982101,
+    "sourceLines": 26543,
+    "runtimeClasses": 76,
+    "runtimeMethods": 1628
+  },
+  "tags": [
+    {
+      "id": "aim",
+      "label": "Aim",
+      "description": "Aimbot, aim line and aim settings",
+      "count": 5
+    },
+    {
+      "id": "esp",
+      "label": "ESP",
+      "description": "ESP overlay / ESP toggles",
+      "count": 2
+    },
+    {
+      "id": "skin",
+      "label": "Skin",
+      "description": "Skin unlock and skin UI strings",
+      "count": 3
+    },
+    {
+      "id": "auto",
+      "label": "Auto",
+      "description": "Auto-play / auto-skill / auto-heal toggles",
+      "count": 5
+    },
+    {
+      "id": "menu",
+      "label": "Menu",
+      "description": "Menu chrome and menu-related strings",
+      "count": 49
+    },
+    {
+      "id": "metal",
+      "label": "Metal",
+      "description": "Metal renderer / MTKView code",
+      "count": 34
+    }
+  ],
+  "classes": [
+    {
+      "name": "AOVLOAD",
+      "super": "NSObject",
+      "address": "0x01740f28",
+      "declaredMethods": 30,
+      "decompiled": 30
+    },
+    {
+      "name": "ClearALLDatAPP",
+      "super": "NSObject",
+      "address": "0x01740f78",
+      "declaredMethods": 1,
+      "decompiled": 1
+    },
+    {
+      "name": "FramebufferDescriptor",
+      "super": "NSObject",
+      "address": "0x017411f8",
+      "declaredMethods": 12,
+      "decompiled": 12
+    },
+    {
+      "name": "ImGuiDrawView",
+      "super": "NSObject",
+      "address": "0x01741310",
+      "declaredMethods": 71,
+      "decompiled": 71
+    },
+    {
+      "name": "ImGuiLoad",
+      "super": "NSObject",
+      "address": "0x01740ff0",
+      "declaredMethods": 6,
+      "decompiled": 6
+    },
+    {
+      "name": "ImGuiTouchView",
+      "super": "NSObject",
+      "address": "0x01740fa0",
+      "declaredMethods": 1,
+      "decompiled": 1
+    },
+    {
+      "name": "InternalFPSMonitor",
+      "super": "NSObject",
+      "address": "0x01741180",
+      "declaredMethods": 14,
+      "decompiled": 14
+    },
+    {
+      "name": "JGProgressHUD",
+      "super": "NSObject",
+      "address": "0x01740640",
+      "declaredMethods": 89,
+      "decompiled": 2
+    },
+    {
+      "name": "JHPP",
+      "super": "NSObject",
+      "address": "0x01741068",
+      "declaredMethods": 16,
+      "decompiled": 1
+    },
+    {
+      "name": "main",
+      "super": "NSObject",
+      "address": "0x017413b0",
+      "declaredMethods": 18,
+      "decompiled": 4
+    },
+    {
+      "name": "MenuInteraction",
+      "super": "NSObject",
+      "address": "0x01740ed8",
+      "declaredMethods": 5,
+      "decompiled": 5
+    },
+    {
+      "name": "MetalBuffer",
+      "super": "NSObject",
+      "address": "0x01741220",
+      "declaredMethods": 6,
+      "decompiled": 6
+    },
+    {
+      "name": "MetalContext",
+      "super": "NSObject",
+      "address": "0x017411d0",
+      "declaredMethods": 23,
+      "decompiled": 23
+    },
+    {
+      "name": "PPTFInner",
+      "super": "NSObject",
+      "address": "0x0173fda8",
+      "declaredMethods": 1,
+      "decompiled": 1
+    },
+    {
+      "name": "SaveSetting",
+      "super": "NSObject",
+      "address": "0x01741130",
+      "declaredMethods": 21,
+      "decompiled": 21
+    },
+    {
+      "name": "SCLAlertView",
+      "super": "NSObject",
+      "address": "0x01740af0",
+      "declaredMethods": 244,
+      "decompiled": 3
+    },
+    {
+      "name": "SCLAlertViewResponder",
+      "super": "NSObject",
+      "address": "0x01740cd0",
+      "declaredMethods": 7,
+      "decompiled": 7
+    },
+    {
+      "name": "SSZipArchive",
+      "super": "NSObject",
+      "address": "0x01741400",
+      "declaredMethods": 26,
+      "decompiled": 1
+    },
+    {
+      "name": "ThorneDraggableButton",
+      "super": "NSObject",
+      "address": "0x017412e8",
+      "declaredMethods": 15,
+      "decompiled": 15
+    },
+    {
+      "name": "TimerView",
+      "super": "NSObject",
+      "address": "0x017410e0",
+      "declaredMethods": 8,
+      "decompiled": 8
+    },
+    {
+      "name": "VideoSanh",
+      "super": "NSObject",
+      "address": "0x01741388",
+      "declaredMethods": 5,
+      "decompiled": 5
+    },
+    {
+      "name": "Global",
+      "super": "",
+      "address": "",
+      "declaredMethods": 0,
+      "decompiled": 45
+    }
+  ],
+  "filterSemantics": {
+    "keyword": "all selected tags must match",
+    "class": "exact match",
+    "search": "all whitespace-separated terms must match; bodies only when code search is enabled"
+  },
+  "functions": [
+    {
+      "address": "00006238",
+      "class": "PPTFInner",
+      "kind": "",
+      "name": "canBecomeFirstResponder",
+      "symbol": "PPTFInner :: canBecomeFirstResponder",
+      "kindLabel": "method",
+      "file": "canBecomeFirstResponder_00006238.c",
+      "size": 128,
+      "callers": [],
+      "keywords": [
+        "esp:canBecomeFirstResponder"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 35,
+      "sourceSha256": "8b4e4e0607aba5950b1bbef0e993e95f96b9d21b05c1f05eb603ec1f2c58a520"
+    },
+    {
+      "address": "000208ec",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_000208ec",
+      "symbol": "FUN_000208ec",
+      "kindLabel": "function",
+      "file": "FUN_000208ec_000208ec.c",
+      "size": 184,
+      "callers": [
+        "showInView:title:message:okText:contactText:contactUrl:placeholder:timeout:onSubmit:",
+        "showInView:title:message:okText:contactText:contactUrl:placeholder:timeout:theme:onSubmit:",
+        "FUN_00077194",
+        "FUN_0007890c",
+        "FUN_00109358"
+      ],
+      "keywords": [
+        "esp:isFirstResponder"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 42,
+      "sourceSha256": "3ad951f76690657c5e471b2c7d981903d24368361f498ec92ee559c126bf3a72"
+    },
+    {
+      "address": "00021274",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_00021274",
+      "symbol": "FUN_00021274",
+      "kindLabel": "function",
+      "file": "FUN_00021274_00021274.c",
+      "size": 8000,
+      "callers": [
+        "pp_2f4e00fddc454f91812599",
+        "FUN_001320e8",
+        "FUN_000d1b1c",
+        "FUN_00105454",
+        "FUN_0010a5f8"
+      ],
+      "keywords": [
+        "esp:whitespaceAndNewlineCharacterSet"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 983,
+      "sourceSha256": "62f76e22635bd19bd61c57d4e98b342392d2b8df6cf8e3bdbe30eddaae138595"
+    },
+    {
+      "address": "00023d48",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_00023d48",
+      "symbol": "FUN_00023d48",
+      "kindLabel": "function",
+      "file": "FUN_00023d48_00023d48.c",
+      "size": 228,
+      "callers": [
+        "textFieldDidEndEditing:",
+        "FUN_00023ccc",
+        "FUN_0002fe3c"
+      ],
+      "keywords": [
+        "esp:isFirstResponder"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 51,
+      "sourceSha256": "24d65b4bcce91f4d0a60efab9a6241615bf5abb8ab0ff982e1e8b9be0d93b6e1"
+    },
+    {
+      "address": "0004f72c",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_0004f72c",
+      "symbol": "FUN_0004f72c",
+      "kindLabel": "function",
+      "file": "FUN_0004f72c_0004f72c.c",
+      "size": 1564,
+      "callers": [
+        "shouldAutorotate",
+        "supportedInterfaceOrientations",
+        "FUN_000f5508"
+      ],
+      "keywords": [
+        "esp:respondsToSelector:"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 220,
+      "sourceSha256": "1d6cd2f15e0de7a4809b0615e202506db67d4d11b3d68f0f9b63810e3268ff8a"
+    },
+    {
+      "address": "0006cadc",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_0006cadc",
+      "symbol": "FUN_0006cadc",
+      "kindLabel": "function",
+      "file": "FUN_0006cadc_0006cadc.c",
+      "size": 3856,
+      "callers": [],
+      "keywords": [
+        "esp:respondsToSelector:"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 521,
+      "sourceSha256": "68d7eee169fdc0a8c61106c54b53c655b6e75f326d851b4175a0550d34141ed8"
+    },
+    {
+      "address": "0007740c",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_0007740c",
+      "symbol": "FUN_0007740c",
+      "kindLabel": "function",
+      "file": "FUN_0007740c_0007740c.c",
+      "size": 120,
+      "callers": [
+        "FUN_000208ec"
+      ],
+      "keywords": [
+        "esp:isFirstResponder"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 30,
+      "sourceSha256": "fc315530155d643cc1d2966da29d848037aa636367765715fb8c02e943941db3"
+    },
+    {
+      "address": "00077484",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_00077484",
+      "symbol": "FUN_00077484",
+      "kindLabel": "function",
+      "file": "FUN_00077484_00077484.c",
+      "size": 824,
+      "callers": [
+        "FUN_0007740c",
+        "FUN_00077804"
+      ],
+      "keywords": [
+        "esp:isFirstResponder",
+        "esp:becomeFirstResponder"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 149,
+      "sourceSha256": "8c6a632387b4290a93b6363453cd3e6da893867b825886a77411cdbef34dc762"
+    },
+    {
+      "address": "0007890c",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_0007890c",
+      "symbol": "FUN_0007890c",
+      "kindLabel": "function",
+      "file": "FUN_0007890c_0007890c.c",
+      "size": 184,
+      "callers": [
+        "FUN_00023d48"
+      ],
+      "keywords": [
+        "esp:isFirstResponder"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 52,
+      "sourceSha256": "50f09b6b669a43bea4d4fff53c6bf631d0b1bb685f5b54d252acb77de4c4fc1d"
+    },
+    {
+      "address": "000d1c30",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_000d1c30",
+      "symbol": "FUN_000d1c30",
+      "kindLabel": "function",
+      "file": "FUN_000d1c30_000d1c30.c",
+      "size": 572,
+      "callers": [
+        "FUN_000d1b1c",
+        "FUN_00105454"
+      ],
+      "keywords": [
+        "esp:whitespaceAndNewlineCharacterSet"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 108,
+      "sourceSha256": "690dda7cee84da71d0a6428cf6e7b9cb856424253dea857ae11bb3bffd0146f7"
+    },
+    {
+      "address": "000d4fcc",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_000d4fcc",
+      "symbol": "FUN_000d4fcc",
+      "kindLabel": "function",
+      "file": "FUN_000d4fcc_000d4fcc.c",
+      "size": 572,
+      "callers": [
+        "FUN_000d4f28",
+        "FUN_00106ec0"
+      ],
+      "keywords": [
+        "esp:whitespaceAndNewlineCharacterSet"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 108,
+      "sourceSha256": "e0b65b9a79baf3b98b4a5029209ff99b3027b70cea98b134ee1786660fbebb7c"
+    },
+    {
+      "address": "000d526c",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_000d526c",
+      "symbol": "FUN_000d526c",
+      "kindLabel": "function",
+      "file": "FUN_000d526c_000d526c.c",
+      "size": 4584,
+      "callers": [
+        "FUN_000d4f28",
+        "FUN_00106ec0",
+        "FUN_00107b78"
+      ],
+      "keywords": [
+        "esp:whitespaceAndNewlineCharacterSet"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 559,
+      "sourceSha256": "2806ceb0c8008bee054c70fae91efb095231d19744a60b1457d5b44124c26774"
+    },
+    {
+      "address": "000e6c04",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_000e6c04",
+      "symbol": "FUN_000e6c04",
+      "kindLabel": "function",
+      "file": "FUN_000e6c04_000e6c04.c",
+      "size": 1580,
+      "callers": [
+        "FUN_000e6a80",
+        "FUN_000d7960",
+        "FUN_001234a8",
+        "FUN_000f3f88"
+      ],
+      "keywords": [
+        "esp:respondsToSelector:"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 244,
+      "sourceSha256": "934f4d93fc0b95bc28e8951fc839c121c0f6f3f7eb6f97c89227d8dd31e5a9f4"
+    },
+    {
+      "address": "0013654c",
+      "class": "JGProgressHUD",
+      "kind": "",
+      "name": "setParallaxMode:",
+      "symbol": "JGProgressHUD :: setParallaxMode:",
+      "kindLabel": "method",
+      "file": "setParallaxMode__0013654c.c",
+      "size": 80,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 24,
+      "sourceSha256": "6890210854054bff6bafc85ddc850f03a133ae1f8f1e2bb079512e510cde6888"
+    },
+    {
+      "address": "001371b8",
+      "class": "JGProgressHUD",
+      "kind": "",
+      "name": "parallaxMode",
+      "symbol": "JGProgressHUD :: parallaxMode",
+      "kindLabel": "method",
+      "file": "parallaxMode_001371b8.c",
+      "size": 12,
+      "callers": [
+        "setParallaxMode:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 18,
+      "sourceSha256": "07d6c7a585001ad1d286c649930ad0a5ac234f75807b96aee6d67e057dce49ed"
+    },
+    {
+      "address": "0013c620",
+      "class": "SCLAlertView",
+      "kind": "",
+      "name": "isModal",
+      "symbol": "SCLAlertView :: isModal",
+      "kindLabel": "method",
+      "file": "isModal_0013c620.c",
+      "size": 116,
+      "callers": [
+        "viewWillLayoutSubviews"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 39,
+      "sourceSha256": "94a7d4c8284e019ea23d7d4555d72cd08cf32ab6d7f5967e99888716a535a95d"
+    },
+    {
+      "address": "0013f264",
+      "class": "SCLAlertView",
+      "kind": "",
+      "name": "showTitle:image:color:title:subTitle:duration:completeText:style:",
+      "symbol": "SCLAlertView :: showTitle:image:color:title:subTitle:duration:completeText:style:",
+      "kindLabel": "method",
+      "file": "showTitle_image_color_title_subTitle_duration_completeText_style__0013f264.c",
+      "size": 4152,
+      "callers": [
+        "showTitle:title:subTitle:style:closeButtonTitle:duration:",
+        "showCustom:image:color:title:subTitle:closeButtonTitle:duration:",
+        "showCustom:color:title:subTitle:closeButtonTitle:duration:",
+        "sclPPShowEnterKeyWithTitle:subTitle:placeholder:okTitle:contactTitle:duration:onSubmit:onContact:onTimeout:"
+      ],
+      "keywords": [
+        "esp:whitespaceAndNewlineCharacterSet"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 493,
+      "sourceSha256": "c9504517d2b003bba288b3607ac7d897e9ea267b8505790785d1881a2b4cceae"
+    },
+    {
+      "address": "00147d88",
+      "class": "SCLAlertViewResponder",
+      "kind": "",
+      "name": "init:",
+      "symbol": "SCLAlertViewResponder :: init:",
+      "kindLabel": "method",
+      "file": "init__00147d88.c",
+      "size": 112,
+      "callers": [
+        "showTitle:image:color:title:subTitle:duration:completeText:style:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 28,
+      "sourceSha256": "6bff641ba57d323a4d9541c9b9bdbe804d212b1668d1b6d4b890426debec31da"
+    },
+    {
+      "address": "00147df8",
+      "class": "SCLAlertViewResponder",
+      "kind": "",
+      "name": "setTitle:",
+      "symbol": "SCLAlertViewResponder :: setTitle:",
+      "kindLabel": "method",
+      "file": "setTitle__00147df8.c",
+      "size": 128,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 29,
+      "sourceSha256": "40b13134ce697389399b994c157ac41290789e7c7156ebb273194fec22752e1f"
+    },
+    {
+      "address": "00147e78",
+      "class": "SCLAlertViewResponder",
+      "kind": "",
+      "name": "setSubTitle:",
+      "symbol": "SCLAlertViewResponder :: setSubTitle:",
+      "kindLabel": "method",
+      "file": "setSubTitle__00147e78.c",
+      "size": 128,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 29,
+      "sourceSha256": "57cf7194a0b9afb0f493fc8b92533461da506c1b79e97e93ee73887f004feb5c"
+    },
+    {
+      "address": "00147ef8",
+      "class": "SCLAlertViewResponder",
+      "kind": "",
+      "name": "close",
+      "symbol": "SCLAlertViewResponder :: close",
+      "kindLabel": "method",
+      "file": "close_00147ef8.c",
+      "size": 64,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 22,
+      "sourceSha256": "5ee9e426eeea13e1ac2685222dd45f9741405a5b2625ee762ab6acc52ea003cd"
+    },
+    {
+      "address": "00147f38",
+      "class": "SCLAlertViewResponder",
+      "kind": "",
+      "name": "alertview",
+      "symbol": "SCLAlertViewResponder :: alertview",
+      "kindLabel": "method",
+      "file": "alertview_00147f38.c",
+      "size": 24,
+      "callers": [
+        "setTitle:",
+        "setSubTitle:",
+        "close"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 17,
+      "sourceSha256": "0c174a914286f89257061a081a37d76d050e9eb874af58a69d354a52a73ec7c4"
+    },
+    {
+      "address": "00147f50",
+      "class": "SCLAlertViewResponder",
+      "kind": "",
+      "name": "setAlertview:",
+      "symbol": "SCLAlertViewResponder :: setAlertview:",
+      "kindLabel": "method",
+      "file": "setAlertview__00147f50.c",
+      "size": 12,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 17,
+      "sourceSha256": "d091478686b2ab47011a8186afda5172852f097b979b6f479173267daae9c5b4"
+    },
+    {
+      "address": "00147f5c",
+      "class": "SCLAlertViewResponder",
+      "kind": "",
+      "name": ".cxx_destruct",
+      "symbol": "SCLAlertViewResponder :: .cxx_destruct",
+      "kindLabel": "method",
+      "file": "_cxx_destruct_00147f5c.c",
+      "size": 8,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 16,
+      "sourceSha256": "494b27f33ca63dc6c2940a700e62e83998e0ecb444cd66defa19a1215efebfd8"
+    },
+    {
+      "address": "0014d66c",
+      "class": "SCLAlertView",
+      "kind": "",
+      "name": "pp_isDarkMode",
+      "symbol": "SCLAlertView :: pp_isDarkMode",
+      "kindLabel": "method",
+      "file": "pp_isDarkMode_0014d66c.c",
+      "size": 368,
+      "callers": [
+        "sclPPShowEnterKeyWithTitle:subTitle:placeholder:okTitle:contactTitle:duration:onSubmit:onContact:onTimeout:",
+        "sclPPApplyAdaptiveAppearance"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 45,
+      "sourceSha256": "6f14deb5913c6ae428d0f4619089e55c2cacfdc9a69cbb8020b909d139064601"
+    },
+    {
+      "address": "0014f6b0",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_0014f6b0",
+      "symbol": "FUN_0014f6b0",
+      "kindLabel": "function",
+      "file": "FUN_0014f6b0_0014f6b0.c",
+      "size": 1040,
+      "callers": [
+        "sclPPShowEnterKeyWithTitle:subTitle:placeholder:okTitle:contactTitle:duration:onSubmit:onContact:onTimeout:"
+      ],
+      "keywords": [
+        "esp:becomeFirstResponder",
+        "esp:whitespaceAndNewlineCharacterSet"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 147,
+      "sourceSha256": "f4aa0c542dc38b7fef090cb87da988eea0adf39e90dbd637a9438118c7334271"
+    },
+    {
+      "address": "0014fc84",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_0014fc84",
+      "symbol": "FUN_0014fc84",
+      "kindLabel": "function",
+      "file": "FUN_0014fc84_0014fc84.c",
+      "size": 92,
+      "callers": [
+        "sclPPShowEnterKeyWithTitle:subTitle:placeholder:okTitle:contactTitle:duration:onSubmit:onContact:onTimeout:"
+      ],
+      "keywords": [
+        "esp:becomeFirstResponder",
+        "esp:isFirstResponder"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 22,
+      "sourceSha256": "ec12e362051126fb129e2bbc5013b498d2c17495fee31172cbdb85372d588ab7"
+    },
+    {
+      "address": "002a9410",
+      "class": "MenuInteraction",
+      "kind": "-",
+      "name": "hitTest:withEvent:",
+      "symbol": "-[MenuInteraction hitTest:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "MenuInteraction_hitTest_withEvent__002a9410.c",
+      "size": 664,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 79,
+      "sourceSha256": "425630fc987f04109236ecbe5c81b11d7a66f629a1ef4fa3e40591a1e5fca07e"
+    },
+    {
+      "address": "002a9704",
+      "class": "MenuInteraction",
+      "kind": "-",
+      "name": "touchesBegan:withEvent:",
+      "symbol": "-[MenuInteraction touchesBegan:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "MenuInteraction_touchesBegan_withEvent__002a9704.c",
+      "size": 164,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 28,
+      "sourceSha256": "093c6f2b0aa6c79c76ca742196a7cdf0822e2081b8c09d5e1e66e4b363309eaf"
+    },
+    {
+      "address": "002a97cc",
+      "class": "MenuInteraction",
+      "kind": "-",
+      "name": "touchesMoved:withEvent:",
+      "symbol": "-[MenuInteraction touchesMoved:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "MenuInteraction_touchesMoved_withEvent__002a97cc.c",
+      "size": 164,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 28,
+      "sourceSha256": "7a02bf6aeb6ad881b1431dc9c5fbf611af814a65d0cb7f0b8c2daa27de4c2550"
+    },
+    {
+      "address": "002a9894",
+      "class": "MenuInteraction",
+      "kind": "-",
+      "name": "touchesCancelled:withEvent:",
+      "symbol": "-[MenuInteraction touchesCancelled:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "MenuInteraction_touchesCancelled_withEvent__002a9894.c",
+      "size": 164,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 28,
+      "sourceSha256": "6323709374f147e6e77e768cb551c963d44edf092ab08fbcc449ab9825b1b880"
+    },
+    {
+      "address": "002a995c",
+      "class": "MenuInteraction",
+      "kind": "-",
+      "name": "touchesEnded:withEvent:",
+      "symbol": "-[MenuInteraction touchesEnded:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "MenuInteraction_touchesEnded_withEvent__002a995c.c",
+      "size": 164,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 28,
+      "sourceSha256": "c2696e0811a48871f55615717155287ed8a548162a6374b7cdb281a73a766b2d"
+    },
+    {
+      "address": "002a9a24",
+      "class": "AOVLOAD",
+      "kind": "+",
+      "name": "load",
+      "symbol": "+[AOVLOAD load]",
+      "kindLabel": "class method",
+      "file": "AOVLOAD_cls_load_002a9a24.c",
+      "size": 116,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 27,
+      "sourceSha256": "f0273ff58b8010b7c1da5174dcb2f0ff5a6f5ba60bfc945e5add9a0bb611b0cb"
+    },
+    {
+      "address": "002a9e20",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002a9e20",
+      "symbol": "FUN_002a9e20",
+      "kindLabel": "function",
+      "file": "FUN_002a9e20_002a9e20.c",
+      "size": 72,
+      "callers": [],
+      "keywords": [
+        "Menu:showMenu"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 16,
+      "sourceSha256": "f8217d3620e5ba976fef057aa75468596cc05c86acb37717b75d39928d1e68eb"
+    },
+    {
+      "address": "002a9e68",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "setupStreamHide",
+      "symbol": "-[AOVLOAD setupStreamHide]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_setupStreamHide_002a9e68.c",
+      "size": 1048,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 85,
+      "sourceSha256": "be923b7b64501f7576f0213c2300c36264bc0b2422b07d31150305886741542e"
+    },
+    {
+      "address": "002aa324",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "setupIconView",
+      "symbol": "-[AOVLOAD setupIconView]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_setupIconView_002aa324.c",
+      "size": 5112,
+      "callers": [],
+      "keywords": [
+        "Menu:resetMenuCapsulePress",
+        "Menu:setMenuCapsuleEdgeLight:",
+        "menu:menuCapsuleEdgeLight",
+        "Menu:setMenuCapsulePressGlow:",
+        "menu:menuCapsulePressGlow",
+        "Menu:setMenuCapsuleLabel:",
+        "menu:menuCapsuleLabel",
+        "Menu:refreshMenuCapsule",
+        "menu:menuCapsuleTimer",
+        "Menu:setMenuCapsuleTimer:"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 389,
+      "sourceSha256": "6fdbbfaa773235540f2ae8f9354a128c211af9e4c4349a5abd528861ef1f2c1f"
+    },
+    {
+      "address": "002abe78",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002abe78",
+      "symbol": "FUN_002abe78",
+      "kindLabel": "function",
+      "file": "FUN_002abe78_002abe78.c",
+      "size": 112,
+      "callers": [
+        "setupIconView"
+      ],
+      "keywords": [
+        "Menu:refreshMenuCapsule"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 23,
+      "sourceSha256": "234ed42652f25dd1058be0d6d9aae8b83d2949edcc2562fec9cbd2e3d0133785"
+    },
+    {
+      "address": "002abf04",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "refreshMenuCapsule",
+      "symbol": "-[AOVLOAD refreshMenuCapsule]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_refreshMenuCapsule_002abf04.c",
+      "size": 1208,
+      "callers": [
+        "setupIconView",
+        "handleSingleTap"
+      ],
+      "keywords": [
+        "menu:menuCapsuleLabel",
+        "menu:menuCapsuleOpen",
+        "Menu:setMenuCapsuleOpen:"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 129,
+      "sourceSha256": "630a5ddc1a5f1e65ffbe4d024c63281522e2a46749103a06714d41742fbc663c"
+    },
+    {
+      "address": "002ac488",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "iconTouchDown:withEvent:",
+      "symbol": "-[AOVLOAD iconTouchDown:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_iconTouchDown_withEvent__002ac488.c",
+      "size": 344,
+      "callers": [],
+      "keywords": [
+        "Menu:setMenuCapsuleDragged:",
+        "Menu:setMenuCapsuleTouchStart:",
+        "Menu:setMenuCapsuleCenterStart:"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 59,
+      "sourceSha256": "6a3a10db56ba21a1940a2420add4581f8084bf1f8f8d5485f95d323c5aad0724"
+    },
+    {
+      "address": "002ac614",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002ac614",
+      "symbol": "FUN_002ac614",
+      "kindLabel": "function",
+      "file": "FUN_002ac614_002ac614.c",
+      "size": 208,
+      "callers": [
+        "iconTouchDown:withEvent:"
+      ],
+      "keywords": [
+        "menu:menuCapsulePressGlow"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 47,
+      "sourceSha256": "9ddbcf2121ece1e99202b897d1d2c348f187c390ac848b5ce4406b5add01af75"
+    },
+    {
+      "address": "002ac6fc",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "resetMenuCapsulePress",
+      "symbol": "-[AOVLOAD resetMenuCapsulePress]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_resetMenuCapsulePress_002ac6fc.c",
+      "size": 328,
+      "callers": [
+        "handleSingleTap"
+      ],
+      "keywords": [
+        "menu:menuCapsuleDragged"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 63,
+      "sourceSha256": "2558e6cd6bf45b2833a92d529b9552b9c7839dd11f48a786614054e1242c8557"
+    },
+    {
+      "address": "002ac864",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002ac864",
+      "symbol": "FUN_002ac864",
+      "kindLabel": "function",
+      "file": "FUN_002ac864_002ac864.c",
+      "size": 240,
+      "callers": [
+        "resetMenuCapsulePress"
+      ],
+      "keywords": [
+        "menu:menuCapsulePressGlow"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 44,
+      "sourceSha256": "4e7152ce926c3b86397fc0f5f5df870ab01c3d3a2d3d4b60d6f966d68c5248b5"
+    },
+    {
+      "address": "002ac96c",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "buttonDragged:withEvent:",
+      "symbol": "-[AOVLOAD buttonDragged:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_buttonDragged_withEvent__002ac96c.c",
+      "size": 648,
+      "callers": [],
+      "keywords": [
+        "Menu:setMenuCapsuleDragged:",
+        "menu:menuCapsuleDragged",
+        "menu:menuCapsuleTouchStart",
+        "menu:menuCapsuleCenterStart"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 87,
+      "sourceSha256": "2560c3752e7117e6c1f41d3741a9b5e321f0d6b0fca4a6098f4fd7d0111ebc5c"
+    },
+    {
+      "address": "002acc60",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "handleSingleTap",
+      "symbol": "-[AOVLOAD handleSingleTap]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_handleSingleTap_002acc60.c",
+      "size": 1356,
+      "callers": [],
+      "keywords": [
+        "Menu:showMenu",
+        "Menu:resetMenuCapsulePress",
+        "menu:menuCapsuleEdgeLight",
+        "Menu:refreshMenuCapsule",
+        "menu:menuCapsuleDragged",
+        "Menu:hideMenu"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 123,
+      "sourceSha256": "8ad8ed33deb04692b185825af4fe0f27d627d23de39a7ba68fb9e6bfb0a0bac0"
+    },
+    {
+      "address": "002ad2b0",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "showMenu",
+      "symbol": "-[AOVLOAD showMenu]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_showMenu_002ad2b0.c",
+      "size": 632,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 58,
+      "sourceSha256": "6a4936289e4b86662a1db35e5c5861bf5a885c6fffbb572970677d761fe5aef4"
+    },
+    {
+      "address": "002ad588",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "applyStreamerMode",
+      "symbol": "-[AOVLOAD applyStreamerMode]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_applyStreamerMode_002ad588.c",
+      "size": 384,
+      "callers": [
+        "setupStreamHide",
+        "showMenu"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 49,
+      "sourceSha256": "392c67a663ea9249b8dc71b23943e7d0fd9f95feb98ff4e902d6d0e0e05f1740"
+    },
+    {
+      "address": "002ad730",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "hideMenu",
+      "symbol": "-[AOVLOAD hideMenu]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_hideMenu_002ad730.c",
+      "size": 88,
+      "callers": [
+        "handleSingleTap"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 25,
+      "sourceSha256": "3b377b45291eff3d699fd15cc319b6fed9ac5bc74d47b1d461dafa04dc0bfe6d"
+    },
+    {
+      "address": "002ad788",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "vna",
+      "symbol": "-[AOVLOAD vna]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_vna_002ad788.c",
+      "size": 8,
+      "callers": [
+        "setupStreamHide",
+        "showMenu",
+        "applyStreamerMode",
+        "hideMenu"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "6b9e262c4b35002620db11d025789c40d444f5d07b127c3e1398500f582465e7"
+    },
+    {
+      "address": "002ad790",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "setVna:",
+      "symbol": "-[AOVLOAD setVna:]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_setVna__002ad790.c",
+      "size": 12,
+      "callers": [
+        "setupStreamHide",
+        "showMenu"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "4e7005e5400d31f0674d4acc63c5a33f33ff26f6b35fd560b27d223f96ff403c"
+    },
+    {
+      "address": "002ad79c",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "menuCapsuleLabel",
+      "symbol": "-[AOVLOAD menuCapsuleLabel]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_menuCapsuleLabel_002ad79c.c",
+      "size": 8,
+      "callers": [
+        "setupIconView",
+        "refreshMenuCapsule"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "544614dcddd6b1e11533702e2c4e054fc9c9c2e2ffabb881fa9f631a2c6a93e1"
+    },
+    {
+      "address": "002ad7a4",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "setMenuCapsuleLabel:",
+      "symbol": "-[AOVLOAD setMenuCapsuleLabel:]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_setMenuCapsuleLabel__002ad7a4.c",
+      "size": 12,
+      "callers": [
+        "setupIconView"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "07f185022eedf7f8b48c3af2477fa159263d979eac53679ffbb5f6937124e7bc"
+    },
+    {
+      "address": "002ad7b0",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "menuCapsulePressGlow",
+      "symbol": "-[AOVLOAD menuCapsulePressGlow]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_menuCapsulePressGlow_002ad7b0.c",
+      "size": 8,
+      "callers": [
+        "setupIconView"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "682d2fccf8fddb82d71cfa4c227451b6b3296905158ba4b6010f093fbd4c94ee"
+    },
+    {
+      "address": "002ad7b8",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "setMenuCapsulePressGlow:",
+      "symbol": "-[AOVLOAD setMenuCapsulePressGlow:]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_setMenuCapsulePressGlow__002ad7b8.c",
+      "size": 12,
+      "callers": [
+        "setupIconView"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "d461cdf6351d2a7eb2bb3534327a1d08736b50efcb7038de86dfd9cb66764f61"
+    },
+    {
+      "address": "002ad7c4",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "menuCapsuleEdgeLight",
+      "symbol": "-[AOVLOAD menuCapsuleEdgeLight]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_menuCapsuleEdgeLight_002ad7c4.c",
+      "size": 8,
+      "callers": [
+        "setupIconView",
+        "handleSingleTap"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "cd07be86b67e715a11dacbab4f0a2404a7d5308d20d60f6aafdcad4606e48e92"
+    },
+    {
+      "address": "002ad7cc",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "setMenuCapsuleEdgeLight:",
+      "symbol": "-[AOVLOAD setMenuCapsuleEdgeLight:]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_setMenuCapsuleEdgeLight__002ad7cc.c",
+      "size": 12,
+      "callers": [
+        "setupIconView"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "1dc125386093aebbc07b381c9dcd3b25601e654833b41250e04aba1b518d897c"
+    },
+    {
+      "address": "002ad7d8",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "menuCapsuleTimer",
+      "symbol": "-[AOVLOAD menuCapsuleTimer]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_menuCapsuleTimer_002ad7d8.c",
+      "size": 8,
+      "callers": [
+        "setupIconView"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "a9e049b27296b6ed1c1bdcf28ae63d56e496e0bc4ae410cfe826e130f1653e8a"
+    },
+    {
+      "address": "002ad7e0",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "setMenuCapsuleTimer:",
+      "symbol": "-[AOVLOAD setMenuCapsuleTimer:]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_setMenuCapsuleTimer__002ad7e0.c",
+      "size": 12,
+      "callers": [
+        "setupIconView"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "1b50ac2d6348f3a4b80d58e9a4caa85797a0e1e0c0202252f00316b927d95f81"
+    },
+    {
+      "address": "002ad7ec",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "menuCapsuleOpen",
+      "symbol": "-[AOVLOAD menuCapsuleOpen]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_menuCapsuleOpen_002ad7ec.c",
+      "size": 8,
+      "callers": [
+        "refreshMenuCapsule"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "2d283b6d40d44097ddfea99cab9d6eb80cda065244a9cc0cd91761c12e9d4e3e"
+    },
+    {
+      "address": "002ad7f4",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "setMenuCapsuleOpen:",
+      "symbol": "-[AOVLOAD setMenuCapsuleOpen:]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_setMenuCapsuleOpen__002ad7f4.c",
+      "size": 8,
+      "callers": [
+        "refreshMenuCapsule"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "fee8d7e35598d03a78bc11bc4d96b8f775334169e0ef85ae5a99c0d83b27dd84"
+    },
+    {
+      "address": "002ad7fc",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "menuCapsuleDragged",
+      "symbol": "-[AOVLOAD menuCapsuleDragged]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_menuCapsuleDragged_002ad7fc.c",
+      "size": 8,
+      "callers": [
+        "resetMenuCapsulePress",
+        "buttonDragged:withEvent:",
+        "handleSingleTap"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "d03afec5b68705628632fb77bb5282942f9b780c8176994b96a73f4740adb365"
+    },
+    {
+      "address": "002ad804",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "setMenuCapsuleDragged:",
+      "symbol": "-[AOVLOAD setMenuCapsuleDragged:]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_setMenuCapsuleDragged__002ad804.c",
+      "size": 8,
+      "callers": [
+        "iconTouchDown:withEvent:",
+        "buttonDragged:withEvent:"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "b10516b5dd79b5b8ad4ed898b2b983156c008b7bcea40459060a94abe2904f55"
+    },
+    {
+      "address": "002ad80c",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "menuCapsuleTouchStart",
+      "symbol": "-[AOVLOAD menuCapsuleTouchStart]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_menuCapsuleTouchStart_002ad80c.c",
+      "size": 8,
+      "callers": [
+        "buttonDragged:withEvent:"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "a4ff5573542890920fc230660772ba768b0a8ca633e7769284e3609a22b633f8"
+    },
+    {
+      "address": "002ad814",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "setMenuCapsuleTouchStart:",
+      "symbol": "-[AOVLOAD setMenuCapsuleTouchStart:]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_setMenuCapsuleTouchStart__002ad814.c",
+      "size": 8,
+      "callers": [
+        "iconTouchDown:withEvent:"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "3c194b3391de83fe0d33d2a4c1ba3781f73c219ab43a0b8ff307621cbd06a84b"
+    },
+    {
+      "address": "002ad81c",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "menuCapsuleCenterStart",
+      "symbol": "-[AOVLOAD menuCapsuleCenterStart]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_menuCapsuleCenterStart_002ad81c.c",
+      "size": 8,
+      "callers": [
+        "buttonDragged:withEvent:"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "60d2fe8afafe18535035e824c8a7a86286636b9790fd4a7ff4e30410154797a2"
+    },
+    {
+      "address": "002ad824",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": "setMenuCapsuleCenterStart:",
+      "symbol": "-[AOVLOAD setMenuCapsuleCenterStart:]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD_setMenuCapsuleCenterStart__002ad824.c",
+      "size": 8,
+      "callers": [
+        "iconTouchDown:withEvent:"
+      ],
+      "keywords": [],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "27d988e0daafc0ae1fe1db5a1d42119755780916e275cc852cb514a60d243c60"
+    },
+    {
+      "address": "002ad82c",
+      "class": "AOVLOAD",
+      "kind": "-",
+      "name": ".cxx_destruct",
+      "symbol": "-[AOVLOAD .cxx_destruct]",
+      "kindLabel": "instance method",
+      "file": "AOVLOAD__cxx_destruct_002ad82c.c",
+      "size": 84,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 21,
+      "sourceSha256": "34c134e52e8818defff6ea8642c3ff7486230cd85433b76aebd0769135ddfe06"
+    },
+    {
+      "address": "002ad880",
+      "class": "ClearALLDatAPP",
+      "kind": "+",
+      "name": "clearAllData",
+      "symbol": "+[ClearALLDatAPP clearAllData]",
+      "kindLabel": "class method",
+      "file": "ClearALLDatAPP_cls_clearAllData_002ad880.c",
+      "size": 2616,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 231,
+      "sourceSha256": "accbf6109fc2f71bdee3220bdfe7bb08186743514080640778ae7781a8894491"
+    },
+    {
+      "address": "002af8a0",
+      "class": "ImGuiTouchView",
+      "kind": "-",
+      "name": "pointInside:withEvent:",
+      "symbol": "-[ImGuiTouchView pointInside:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiTouchView_pointInside_withEvent__002af8a0.c",
+      "size": 192,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 37,
+      "sourceSha256": "2acf56e374d3d02f1cce6642a3ce15e9635360ba50581acb18c13bb2e4654cf5"
+    },
+    {
+      "address": "002af9a4",
+      "class": "ImGuiLoad",
+      "kind": "+",
+      "name": "share",
+      "symbol": "+[ImGuiLoad share]",
+      "kindLabel": "class method",
+      "file": "ImGuiLoad_cls_share_002af9a4.c",
+      "size": 64,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 20,
+      "sourceSha256": "fd85cfb571d38e3fcb2f0997ecd3269defbb837dd3cbb7e86a099eefb91c98ba"
+    },
+    {
+      "address": "002afa10",
+      "class": "ImGuiLoad",
+      "kind": "-",
+      "name": "show",
+      "symbol": "-[ImGuiLoad show]",
+      "kindLabel": "instance method",
+      "file": "ImGuiLoad_show_002afa10.c",
+      "size": 332,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 38,
+      "sourceSha256": "30b4a0c0b257c2b8e9999e4697db1a88c47b1fc5d0cadf6cc3c0f5e548a51b20"
+    },
+    {
+      "address": "002afb5c",
+      "class": "ImGuiLoad",
+      "kind": "-",
+      "name": "hide",
+      "symbol": "-[ImGuiLoad hide]",
+      "kindLabel": "instance method",
+      "file": "ImGuiLoad_hide_002afb5c.c",
+      "size": 332,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 38,
+      "sourceSha256": "dcb30eb8b34a50e372427a29ba0ff0ea00c89a322551c9099730968f3c441bc4"
+    },
+    {
+      "address": "002afca8",
+      "class": "ImGuiLoad",
+      "kind": "-",
+      "name": "vna",
+      "symbol": "-[ImGuiLoad vna]",
+      "kindLabel": "instance method",
+      "file": "ImGuiLoad_vna_002afca8.c",
+      "size": 8,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "195a804e25acc48607b9d873d8619ab88f6651b6751445acbe1e96e6e92ae154"
+    },
+    {
+      "address": "002afcb0",
+      "class": "ImGuiLoad",
+      "kind": "-",
+      "name": "setVna:",
+      "symbol": "-[ImGuiLoad setVna:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiLoad_setVna__002afcb0.c",
+      "size": 12,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "11e5a717d8bd763ce10581c9f91907f289c02b7b4b1798ca728f2111d028f0a1"
+    },
+    {
+      "address": "002afcbc",
+      "class": "ImGuiLoad",
+      "kind": "-",
+      "name": ".cxx_destruct",
+      "symbol": "-[ImGuiLoad .cxx_destruct]",
+      "kindLabel": "instance method",
+      "file": "ImGuiLoad__cxx_destruct_002afcbc.c",
+      "size": 12,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "509fa8e5e1bbe8aee06a8c58401d8c500e49de5d4cb3428e9d13054ef16aa20d"
+    },
+    {
+      "address": "002b033c",
+      "class": "JHPP",
+      "kind": "",
+      "name": "fetchViewControllerFromView:",
+      "symbol": "JHPP :: fetchViewControllerFromView:",
+      "kindLabel": "method",
+      "file": "fetchViewControllerFromView__002b033c.c",
+      "size": 180,
+      "callers": [
+        "fetchViewController:"
+      ],
+      "keywords": [
+        "esp:nextResponder"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 38,
+      "sourceSha256": "6b1d9952bc76127990a66f0a3a7c2e2c49dd68e615e158e6977d097030b29100"
+    },
+    {
+      "address": "002b0874",
+      "class": "TimerView",
+      "kind": "+",
+      "name": "load",
+      "symbol": "+[TimerView load]",
+      "kindLabel": "class method",
+      "file": "TimerView_cls_load_002b0874.c",
+      "size": 80,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 22,
+      "sourceSha256": "77d732c542a65c4a29eaa86b76fb79c5412e5854a70418b0f4dcec1c8dc11dde"
+    },
+    {
+      "address": "002b098c",
+      "class": "TimerView",
+      "kind": "+",
+      "name": "Timer",
+      "symbol": "+[TimerView Timer]",
+      "kindLabel": "class method",
+      "file": "TimerView_cls_Timer_002b098c.c",
+      "size": 116,
+      "callers": [
+        "FUN_002b08c4"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 35,
+      "sourceSha256": "637dadb07a4f95b4b1783894bd8626effeb3cf0cae69a085381e6b3fab392baa"
+    },
+    {
+      "address": "002b0a00",
+      "class": "TimerView",
+      "kind": "-",
+      "name": "initWithFrame:",
+      "symbol": "-[TimerView initWithFrame:]",
+      "kindLabel": "instance method",
+      "file": "TimerView_initWithFrame__002b0a00.c",
+      "size": 92,
+      "callers": [
+        "Timer"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 28,
+      "sourceSha256": "e28f83675053b308dfccf80858f1f8a636c44f87e032af5e22cd5544517a1ac3"
+    },
+    {
+      "address": "002b0a5c",
+      "class": "TimerView",
+      "kind": "-",
+      "name": "XHLJ",
+      "symbol": "-[TimerView XHLJ]",
+      "kindLabel": "instance method",
+      "file": "TimerView_XHLJ_002b0a5c.c",
+      "size": 104,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 30,
+      "sourceSha256": "4ce5a0805b1540498d2d4cce1d44a9906395d9da92acb0be4ac1c164c07823da"
+    },
+    {
+      "address": "002b0ac4",
+      "class": "TimerView",
+      "kind": "-",
+      "name": "start",
+      "symbol": "-[TimerView start]",
+      "kindLabel": "instance method",
+      "file": "TimerView_start_002b0ac4.c",
+      "size": 116,
+      "callers": [
+        "FUN_002b08c4"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 24,
+      "sourceSha256": "d0700a824128ff8e078043dd22ce09c0f8f228be5b2f4f249975e4455f6a8b93"
+    },
+    {
+      "address": "002b0b38",
+      "class": "TimerView",
+      "kind": "-",
+      "name": "MerOsdk",
+      "symbol": "-[TimerView MerOsdk]",
+      "kindLabel": "instance method",
+      "file": "TimerView_MerOsdk_002b0b38.c",
+      "size": 196,
+      "callers": [
+        "start"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 42,
+      "sourceSha256": "d89998d092716424675f9333246b23782b3e31e263eb91c7072be848cf535dac"
+    },
+    {
+      "address": "002b0c1c",
+      "class": "TimerView",
+      "kind": "-",
+      "name": "setMerOsdk:",
+      "symbol": "-[TimerView setMerOsdk:]",
+      "kindLabel": "instance method",
+      "file": "TimerView_setMerOsdk__002b0c1c.c",
+      "size": 20,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "7710f0b3b2fd42130ceab7f48ac400fb78e37aa6930dfa026ec52e2798e99914"
+    },
+    {
+      "address": "002b0c30",
+      "class": "TimerView",
+      "kind": "-",
+      "name": ".cxx_destruct",
+      "symbol": "-[TimerView .cxx_destruct]",
+      "kindLabel": "instance method",
+      "file": "TimerView__cxx_destruct_002b0c30.c",
+      "size": 16,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "8896830df479cd6e3ac102eb79c5d0a43300895a66f9918fd5a36a350325fda4"
+    },
+    {
+      "address": "002b0c40",
+      "class": "SaveSetting",
+      "kind": "+",
+      "name": "shared",
+      "symbol": "+[SaveSetting shared]",
+      "kindLabel": "class method",
+      "file": "SaveSetting_cls_shared_002b0c40.c",
+      "size": 64,
+      "callers": [
+        "LuuChucNang",
+        "syncFloatingButton:enabled:active:control:title:window:",
+        "dragFloatingControl:",
+        "drawInMTKView:",
+        "FUN_0034001c"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 20,
+      "sourceSha256": "6ca09b03d57414203ecb40174d465c9908e268a341be0605dcb84630c1ddedd3"
+    },
+    {
+      "address": "002b0cf4",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "filePath",
+      "symbol": "-[SaveSetting filePath]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_filePath_002b0cf4.c",
+      "size": 164,
+      "callers": [
+        "loadSettings"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 30,
+      "sourceSha256": "157603653b99253a3ba0729f0341a3546ca96700739fcc01f1592bbda5929967"
+    },
+    {
+      "address": "002b0d98",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "loadSettings",
+      "symbol": "-[SaveSetting loadSettings]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_loadSettings_002b0d98.c",
+      "size": 252,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 35,
+      "sourceSha256": "9e87752b688055e52367918926c722237bf08089dbc79b15668aa6522616a341"
+    },
+    {
+      "address": "002b0e94",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "saveValue:forKey:",
+      "symbol": "-[SaveSetting saveValue:forKey:]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_saveValue_forKey__002b0e94.c",
+      "size": 504,
+      "callers": [
+        "saveBool:forKey:",
+        "saveInt:forKey:",
+        "saveFloat:forKey:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 56,
+      "sourceSha256": "e378f44ec102ed0dc493fa010220f05c0571dd9811ecd938afc379ff67ab7f63"
+    },
+    {
+      "address": "002b11dc",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "valueForSettingKey:",
+      "symbol": "-[SaveSetting valueForSettingKey:]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_valueForSettingKey__002b11dc.c",
+      "size": 156,
+      "callers": [
+        "loadBoolForKey:defaultValue:",
+        "loadIntForKey:defaultValue:",
+        "loadFloatForKey:defaultValue:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 26,
+      "sourceSha256": "af0687fb35cd9dd1e16b3e2c14940746b22dd440a71dbecb901e1ac64e5d299a"
+    },
+    {
+      "address": "002b128c",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "saveBool:forKey:",
+      "symbol": "-[SaveSetting saveBool:forKey:]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_saveBool_forKey__002b128c.c",
+      "size": 140,
+      "callers": [
+        "LuuChucNang",
+        "drawInMTKView:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 25,
+      "sourceSha256": "732bc618a8e2cda54b06bf38614dc8adb5206b466302386c1c44865fff0f43fc"
+    },
+    {
+      "address": "002b1318",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "loadBoolForKey:defaultValue:",
+      "symbol": "-[SaveSetting loadBoolForKey:defaultValue:]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_loadBoolForKey_defaultValue__002b1318.c",
+      "size": 88,
+      "callers": [
+        "FUN_0034001c"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 25,
+      "sourceSha256": "2c144d46deaa7c10adb4adff37cded528c7544c4476ce5b08fd5a2ebb7a35158"
+    },
+    {
+      "address": "002b1370",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "saveInt:forKey:",
+      "symbol": "-[SaveSetting saveInt:forKey:]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_saveInt_forKey__002b1370.c",
+      "size": 140,
+      "callers": [
+        "LuuChucNang"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 25,
+      "sourceSha256": "4124bc8d5e6001dcd45822ee24682372a15e582f9c863414e6f4ce1536a319af"
+    },
+    {
+      "address": "002b13fc",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "loadIntForKey:defaultValue:",
+      "symbol": "-[SaveSetting loadIntForKey:defaultValue:]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_loadIntForKey_defaultValue__002b13fc.c",
+      "size": 88,
+      "callers": [
+        "FUN_0034001c"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 25,
+      "sourceSha256": "3b1a68defbdfb3745f82607afee57c926a2ffe41665bd6f397ec9a5670f329ef"
+    },
+    {
+      "address": "002b1454",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "saveFloat:forKey:",
+      "symbol": "-[SaveSetting saveFloat:forKey:]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_saveFloat_forKey__002b1454.c",
+      "size": 140,
+      "callers": [
+        "LuuChucNang",
+        "dragFloatingControl:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 25,
+      "sourceSha256": "73dc462632f8b4b94e4ef32fc6327b5911969015b97d461e5c8b649ff8255c29"
+    },
+    {
+      "address": "002b14e0",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "loadFloatForKey:defaultValue:",
+      "symbol": "-[SaveSetting loadFloatForKey:defaultValue:]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_loadFloatForKey_defaultValue__002b14e0.c",
+      "size": 96,
+      "callers": [
+        "syncFloatingButton:enabled:active:control:title:window:",
+        "FUN_0034001c"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 26,
+      "sourceSha256": "ff807219c81b99f0895429aa01494f924b71489b0c65e1120ba955d3b4d9797a"
+    },
+    {
+      "address": "002b1540",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "setFilePath:",
+      "symbol": "-[SaveSetting setFilePath:]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_setFilePath__002b1540.c",
+      "size": 12,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "a0b6f2c1c0076c3e51efd65af5e65adf1165709bba86c438c891f537150f5096"
+    },
+    {
+      "address": "002b154c",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "settings",
+      "symbol": "-[SaveSetting settings]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_settings_002b154c.c",
+      "size": 8,
+      "callers": [
+        "loadSettings",
+        "saveValue:forKey:",
+        "valueForSettingKey:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "0ced45c234926a71b342e9949ba964b8cee63035d2f03bbffe7e152228fc3306"
+    },
+    {
+      "address": "002b1554",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "setSettings:",
+      "symbol": "-[SaveSetting setSettings:]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_setSettings__002b1554.c",
+      "size": 12,
+      "callers": [
+        "loadSettings"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "7812312b6e0df96926edc5de8f90728788ad1b0119b30b9099e76517836e83b5"
+    },
+    {
+      "address": "002b1560",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "writeQueue",
+      "symbol": "-[SaveSetting writeQueue]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_writeQueue_002b1560.c",
+      "size": 8,
+      "callers": [
+        "saveValue:forKey:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "417162cd48266daabb2d760e20bbfab3b2f54b75162674285f89799fd8bcfa34"
+    },
+    {
+      "address": "002b1568",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "setWriteQueue:",
+      "symbol": "-[SaveSetting setWriteQueue:]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_setWriteQueue__002b1568.c",
+      "size": 12,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "0b2a17df55e62319a8ebd2d9064e1ebbd1c98f9053bd828af03b26b164b10b0c"
+    },
+    {
+      "address": "002b1574",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "writeScheduled",
+      "symbol": "-[SaveSetting writeScheduled]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_writeScheduled_002b1574.c",
+      "size": 8,
+      "callers": [
+        "saveValue:forKey:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "fb24f11f56a000366fd05b2d8ca0a897cc810b9727834262afa75f1f388625e2"
+    },
+    {
+      "address": "002b157c",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "setWriteScheduled:",
+      "symbol": "-[SaveSetting setWriteScheduled:]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_setWriteScheduled__002b157c.c",
+      "size": 8,
+      "callers": [
+        "saveValue:forKey:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "00dcf13638aa60e2025a74557b564fa1d4705ef6504269b2f615b04ffb43d6f6"
+    },
+    {
+      "address": "002b1584",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "settingsDirty",
+      "symbol": "-[SaveSetting settingsDirty]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_settingsDirty_002b1584.c",
+      "size": 8,
+      "callers": [
+        "saveValue:forKey:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "db4fddf44987e7a1a0e7416d53671f12331a94dd9fe3829e76dd3482ea580fae"
+    },
+    {
+      "address": "002b158c",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": "setSettingsDirty:",
+      "symbol": "-[SaveSetting setSettingsDirty:]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting_setSettingsDirty__002b158c.c",
+      "size": 8,
+      "callers": [
+        "saveValue:forKey:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "16ff6fb9098c0ad99bb8554af6e422e901d5d2faeee51dc7330aec9df2aa2390"
+    },
+    {
+      "address": "002b1594",
+      "class": "SaveSetting",
+      "kind": "-",
+      "name": ".cxx_destruct",
+      "symbol": "-[SaveSetting .cxx_destruct]",
+      "kindLabel": "instance method",
+      "file": "SaveSetting__cxx_destruct_002b1594.c",
+      "size": 60,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 19,
+      "sourceSha256": "6fe659ffd270848777924293db91f5de1555ee20b086dfd1ae3d85509447f2e7"
+    },
+    {
+      "address": "002bf474",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002bf474",
+      "symbol": "FUN_002bf474",
+      "kindLabel": "function",
+      "file": "FUN_002bf474_002bf474.c",
+      "size": 2200,
+      "callers": [
+        "FUN_002c0010"
+      ],
+      "keywords": [
+        "Menu:##MainMenuBar",
+        "menu:(Main menu bar)"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 399,
+      "sourceSha256": "1b681bf13535796d6f7e75e43bef0fcad677117f02826db8b22faceffa49615a"
+    },
+    {
+      "address": "002c543c",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002c543c",
+      "symbol": "FUN_002c543c",
+      "kindLabel": "function",
+      "file": "FUN_002c543c_002c543c.c",
+      "size": 216,
+      "callers": [
+        "FUN_002f1f40",
+        "FUN_002c5570",
+        "FUN_002c5778",
+        "FUN_002c5814",
+        "FUN_002c58b0",
+        "FUN_0030c2fc"
+      ],
+      "keywords": [
+        "Menu:##Menu_%02d"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 42,
+      "sourceSha256": "f2fec3c17caceee6bb1fd8ce8567cdc3ca5bb29285e1907f6b8851fe152935a9"
+    },
+    {
+      "address": "002c7af4",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002c7af4",
+      "symbol": "FUN_002c7af4",
+      "kindLabel": "function",
+      "file": "FUN_002c7af4_002c7af4.c",
+      "size": 5792,
+      "callers": [
+        "FUN_002ccccc"
+      ],
+      "keywords": [
+        "Menu: ChildMenu"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 747,
+      "sourceSha256": "0497a8c6a8d3d31df61d2ec85306ece75266d5e76b8bae4154cbffcf803e97cd"
+    },
+    {
+      "address": "002ca36c",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002ca36c",
+      "symbol": "FUN_002ca36c",
+      "kindLabel": "function",
+      "file": "FUN_002ca36c_002ca36c.c",
+      "size": 1324,
+      "callers": [
+        "FUN_002c93bc"
+      ],
+      "keywords": [
+        "Menu:ChildMenu"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 142,
+      "sourceSha256": "36c78c66475a079582f168d25927af9c28b4bb31c1fafcf5ad3a3b61c1dd3410"
+    },
+    {
+      "address": "002ccba4",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002ccba4",
+      "symbol": "FUN_002ccba4",
+      "kindLabel": "function",
+      "file": "FUN_002ccba4_002ccba4.c",
+      "size": 296,
+      "callers": [
+        "FUN_002ccccc"
+      ],
+      "keywords": [
+        "menu:Alt to jump to the menu layer of a window."
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 44,
+      "sourceSha256": "191bf6c8e5159baec67e66f41a72964e00cf594a084c0a2d26388c3ec0d3c145"
+    },
+    {
+      "address": "002ccccc",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002ccccc",
+      "symbol": "FUN_002ccccc",
+      "kindLabel": "function",
+      "file": "FUN_002ccccc_002ccccc.c",
+      "size": 17784,
+      "callers": [],
+      "keywords": [
+        "menu:Main menu bar",
+        "menu:The 'Examples' menu above leads to more demo contents.",
+        "menu:The 'Tools' menu above gives access to: About Box, Style Editor,"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 2181,
+      "sourceSha256": "c129500b46301d55113523688e2df1c5ea50060b55361da30fcbacb240914dc1"
+    },
+    {
+      "address": "002d175c",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002d175c",
+      "symbol": "FUN_002d175c",
+      "kindLabel": "function",
+      "file": "FUN_002d175c_002d175c.c",
+      "size": 4884,
+      "callers": [
+        "FUN_002ccccc"
+      ],
+      "keywords": [
+        "Menu:WindowMenuButtonPosition",
+        "menu:In the color list:"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 509,
+      "sourceSha256": "4566258cf5456640fd15118da2980119f41123f48a86285e0695c4cd408ff991"
+    },
+    {
+      "address": "002d2a98",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002d2a98",
+      "symbol": "FUN_002d2a98",
+      "kindLabel": "function",
+      "file": "FUN_002d2a98_002d2a98.c",
+      "size": 916,
+      "callers": [
+        "FUN_002ccccc",
+        "FUN_002d7d7c"
+      ],
+      "keywords": [
+        "menu:(demo menu)"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 92,
+      "sourceSha256": "fe3d0d841e5ffaeaf18cc42cf30c05731f71e8455594a0ce8588a5c2bff9ab0d"
+    },
+    {
+      "address": "002d2e94",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002d2e94",
+      "symbol": "FUN_002d2e94",
+      "kindLabel": "function",
+      "file": "FUN_002d2e94_002d2e94.c",
+      "size": 20200,
+      "callers": [
+        "FUN_002ccccc"
+      ],
+      "keywords": [
+        "Menu:MyHelpMenu",
+        "Menu:With Options Menu",
+        "menu:SetColorEditOptions() is designed to allow you to set boot-time default."
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 2407,
+      "sourceSha256": "7d126b740406b47b91e443d71136bacd617cdc7a5cab58e9fb709f8482e8dbfc"
+    },
+    {
+      "address": "002d7d7c",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002d7d7c",
+      "symbol": "FUN_002d7d7c",
+      "kindLabel": "function",
+      "file": "FUN_002d7d7c_002d7d7c.c",
+      "size": 8664,
+      "callers": [
+        "FUN_002ccccc"
+      ],
+      "keywords": [
+        "Menu:Disable Menu"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 942,
+      "sourceSha256": "5c6423d9f2a8ba2e3ba729ff2cc355c6320f01390e50239bb48fec97f45762d3"
+    },
+    {
+      "address": "002d9f54",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002d9f54",
+      "symbol": "FUN_002d9f54",
+      "kindLabel": "function",
+      "file": "FUN_002d9f54_002d9f54.c",
+      "size": 18800,
+      "callers": [
+        "FUN_002ccccc"
+      ],
+      "keywords": [
+        "menu:Context menus",
+        "menu:Click and drag column headers to reorder columns."
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 2196,
+      "sourceSha256": "8e58b6e4982c3da3bbfc1f602cae59f944c8ac590bc0394b9db257a55b694af3"
+    },
+    {
+      "address": "002f1f40",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002f1f40",
+      "symbol": "FUN_002f1f40",
+      "kindLabel": "function",
+      "file": "FUN_002f1f40_002f1f40.c",
+      "size": 3168,
+      "callers": [
+        "FUN_002f35c4",
+        "FUN_002f505c",
+        "FUN_002f573c",
+        "FUN_002f5c30"
+      ],
+      "keywords": [
+        "Menu:##ContextMenu"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 666,
+      "sourceSha256": "c811f5d8f833a709763d499a8e8c43385990a9b8182d90d5ba24595c3e9502e2"
+    },
+    {
+      "address": "002f4004",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_002f4004",
+      "symbol": "FUN_002f4004",
+      "kindLabel": "function",
+      "file": "FUN_002f4004_002f4004.c",
+      "size": 120,
+      "callers": [
+        "FUN_002f35c4",
+        "FUN_002f5d74",
+        "FUN_002f5c30"
+      ],
+      "keywords": [
+        "Menu:##ContextMenu"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 31,
+      "sourceSha256": "1ed5e0ec8b4e58744131a373fffba8bfab599232c55ad224807ce9debbfcbe28"
+    },
+    {
+      "address": "0030be74",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_0030be74",
+      "symbol": "FUN_0030be74",
+      "kindLabel": "function",
+      "file": "FUN_0030be74_0030be74.c",
+      "size": 284,
+      "callers": [
+        "FUN_0030c224",
+        "FUN_002ccccc",
+        "FUN_002d7d7c"
+      ],
+      "keywords": [
+        "menu:##menubar"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 66,
+      "sourceSha256": "63b9d389f6608aaf2e2c90cb8fb8ebf0fcabdf5c855055ac12f6f2ec10a7de80"
+    },
+    {
+      "address": "0030c224",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_0030c224",
+      "symbol": "FUN_0030c224",
+      "kindLabel": "function",
+      "file": "FUN_0030c224_0030c224.c",
+      "size": 140,
+      "callers": [
+        "FUN_002ccccc"
+      ],
+      "keywords": [
+        "Menu:##MainMenuBar"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 36,
+      "sourceSha256": "b4b7f12a6b0625776aa3993fe85320328fca7ed9a1de452b47be54db730f19c7"
+    },
+    {
+      "address": "0031a1d4",
+      "class": "InternalFPSMonitor",
+      "kind": "+",
+      "name": "sharedMonitor",
+      "symbol": "+[InternalFPSMonitor sharedMonitor]",
+      "kindLabel": "class method",
+      "file": "InternalFPSMonitor_cls_sharedMonitor_0031a1d4.c",
+      "size": 64,
+      "callers": [
+        "FUN_0031a608",
+        "FUN_0031a6ec"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "objc-method-list",
+      "lines": 20,
+      "sourceSha256": "859fc55bba9b3dab23017d7922f28f5af21e6e2e6eae12a1d333eaf47b885068"
+    },
+    {
+      "address": "0031a258",
+      "class": "InternalFPSMonitor",
+      "kind": "-",
+      "name": "init",
+      "symbol": "-[InternalFPSMonitor init]",
+      "kindLabel": "instance method",
+      "file": "InternalFPSMonitor_init_0031a258.c",
+      "size": 64,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "objc-method-list",
+      "lines": 27,
+      "sourceSha256": "fc80e8964143a1470583d87dc569a13392f582567f0e2db0cc4652059107a03a"
+    },
+    {
+      "address": "0031a298",
+      "class": "InternalFPSMonitor",
+      "kind": "-",
+      "name": "start",
+      "symbol": "-[InternalFPSMonitor start]",
+      "kindLabel": "instance method",
+      "file": "InternalFPSMonitor_start_0031a298.c",
+      "size": 296,
+      "callers": [
+        "FUN_0031a214"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "objc-method-list",
+      "lines": 41,
+      "sourceSha256": "a232783bdada3ada16e597e83d26f8fd3594ee894160532b32d9c5544232fc13"
+    },
+    {
+      "address": "0031a3d8",
+      "class": "InternalFPSMonitor",
+      "kind": "-",
+      "name": "tick:",
+      "symbol": "-[InternalFPSMonitor tick:]",
+      "kindLabel": "instance method",
+      "file": "InternalFPSMonitor_tick__0031a3d8.c",
+      "size": 284,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "objc-method-list",
+      "lines": 51,
+      "sourceSha256": "c945ab36c130fafd05a55274e5bcb3348dbb688c850a995fb929c150061392a8"
+    },
+    {
+      "address": "0031a52c",
+      "class": "InternalFPSMonitor",
+      "kind": "-",
+      "name": "dealloc",
+      "symbol": "-[InternalFPSMonitor dealloc]",
+      "kindLabel": "instance method",
+      "file": "InternalFPSMonitor_dealloc_0031a52c.c",
+      "size": 96,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "objc-method-list",
+      "lines": 26,
+      "sourceSha256": "e4d8cec6b8212435cf4c445981e1692853d5b0525f09464815fc14eaf2b2fc71"
+    },
+    {
+      "address": "0031a5b8",
+      "class": "InternalFPSMonitor",
+      "kind": "-",
+      "name": "currentFPS",
+      "symbol": "-[InternalFPSMonitor currentFPS]",
+      "kindLabel": "instance method",
+      "file": "InternalFPSMonitor_currentFPS_0031a5b8.c",
+      "size": 8,
+      "callers": [
+        "FUN_0031a608",
+        "FUN_0031a6ec"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "d871de8a8f137c41b1b2c8070dbb1d668f1366e9346bbf23f664da4af2b0574e"
+    },
+    {
+      "address": "0031a5c0",
+      "class": "InternalFPSMonitor",
+      "kind": "-",
+      "name": "setCurrentFPS:",
+      "symbol": "-[InternalFPSMonitor setCurrentFPS:]",
+      "kindLabel": "instance method",
+      "file": "InternalFPSMonitor_setCurrentFPS__0031a5c0.c",
+      "size": 8,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "e18882dcdfcd852ce027e6a13820b11447227b3a998c9ebc3b7c766b605d5dec"
+    },
+    {
+      "address": "0031a5c8",
+      "class": "InternalFPSMonitor",
+      "kind": "-",
+      "name": "displayLink",
+      "symbol": "-[InternalFPSMonitor displayLink]",
+      "kindLabel": "instance method",
+      "file": "InternalFPSMonitor_displayLink_0031a5c8.c",
+      "size": 8,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "c9e60489c3d3723749c4238a901df9429d58ab7f7bde5d23a486e7a567f651d7"
+    },
+    {
+      "address": "0031a5d0",
+      "class": "InternalFPSMonitor",
+      "kind": "-",
+      "name": "setDisplayLink:",
+      "symbol": "-[InternalFPSMonitor setDisplayLink:]",
+      "kindLabel": "instance method",
+      "file": "InternalFPSMonitor_setDisplayLink__0031a5d0.c",
+      "size": 12,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "2615029de39aaac56cf062870ba2097b6cc1c903e26e1ab2e6f9d221b2ebd43e"
+    },
+    {
+      "address": "0031a5dc",
+      "class": "InternalFPSMonitor",
+      "kind": "-",
+      "name": "frameCount",
+      "symbol": "-[InternalFPSMonitor frameCount]",
+      "kindLabel": "instance method",
+      "file": "InternalFPSMonitor_frameCount_0031a5dc.c",
+      "size": 8,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "8943923cde540865b5de1a0f2caeb75a3de8fae64d73ac4dd48329528ef6d156"
+    },
+    {
+      "address": "0031a5e4",
+      "class": "InternalFPSMonitor",
+      "kind": "-",
+      "name": "setFrameCount:",
+      "symbol": "-[InternalFPSMonitor setFrameCount:]",
+      "kindLabel": "instance method",
+      "file": "InternalFPSMonitor_setFrameCount__0031a5e4.c",
+      "size": 8,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "a1f838f472e61f6411450df72e913dcff2e83c994c7870c053239368c18f2daf"
+    },
+    {
+      "address": "0031a5ec",
+      "class": "InternalFPSMonitor",
+      "kind": "-",
+      "name": "lastTime",
+      "symbol": "-[InternalFPSMonitor lastTime]",
+      "kindLabel": "instance method",
+      "file": "InternalFPSMonitor_lastTime_0031a5ec.c",
+      "size": 8,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "219e6e2ff21666281d7ea5a88eac9e38e9ad433835260602eebd5a78197ae9d1"
+    },
+    {
+      "address": "0031a5f4",
+      "class": "InternalFPSMonitor",
+      "kind": "-",
+      "name": "setLastTime:",
+      "symbol": "-[InternalFPSMonitor setLastTime:]",
+      "kindLabel": "instance method",
+      "file": "InternalFPSMonitor_setLastTime__0031a5f4.c",
+      "size": 8,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "2a33163b197be6301e87fff8416422281c306b603ffc5ef80df15e9f7eb85733"
+    },
+    {
+      "address": "0031a5fc",
+      "class": "InternalFPSMonitor",
+      "kind": "-",
+      "name": ".cxx_destruct",
+      "symbol": "-[InternalFPSMonitor .cxx_destruct]",
+      "kindLabel": "instance method",
+      "file": "InternalFPSMonitor__cxx_destruct_0031a5fc.c",
+      "size": 12,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "8d48dc3e1a09bcb45ac26649e724e65ebe354c1958eb8b541e0b8994b0043d3f"
+    },
+    {
+      "address": "0031adb0",
+      "class": "MetalBuffer",
+      "kind": "-",
+      "name": "initWithBuffer:",
+      "symbol": "-[MetalBuffer initWithBuffer:]",
+      "kindLabel": "instance method",
+      "file": "MetalBuffer_initWithBuffer__0031adb0.c",
+      "size": 184,
+      "callers": [
+        "dequeueReusableBufferOfLength:device:"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 36,
+      "sourceSha256": "04f11bd8268690832a3860840df7e51686e77b5aa7be1b66020c6459bac3aec3"
+    },
+    {
+      "address": "0031ae9c",
+      "class": "MetalBuffer",
+      "kind": "-",
+      "name": "buffer",
+      "symbol": "-[MetalBuffer buffer]",
+      "kindLabel": "instance method",
+      "file": "MetalBuffer_buffer_0031ae9c.c",
+      "size": 8,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "d3abbb63cfbbf7c9e78323796428791247dca1c3c0853281f05827e465acb212"
+    },
+    {
+      "address": "0031aea4",
+      "class": "MetalBuffer",
+      "kind": "-",
+      "name": "setBuffer:",
+      "symbol": "-[MetalBuffer setBuffer:]",
+      "kindLabel": "instance method",
+      "file": "MetalBuffer_setBuffer__0031aea4.c",
+      "size": 12,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "4149860359d18b5316a045d91ff9762061cc523ece99273c716fa932774fb09f"
+    },
+    {
+      "address": "0031aeb0",
+      "class": "MetalBuffer",
+      "kind": "-",
+      "name": "lastReuseTime",
+      "symbol": "-[MetalBuffer lastReuseTime]",
+      "kindLabel": "instance method",
+      "file": "MetalBuffer_lastReuseTime_0031aeb0.c",
+      "size": 8,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "6cfe76e33fc60881f16a816bbbc8ea844577d1f432a53a7d6f4be83c65e7ae72"
+    },
+    {
+      "address": "0031aeb8",
+      "class": "MetalBuffer",
+      "kind": "-",
+      "name": "setLastReuseTime:",
+      "symbol": "-[MetalBuffer setLastReuseTime:]",
+      "kindLabel": "instance method",
+      "file": "MetalBuffer_setLastReuseTime__0031aeb8.c",
+      "size": 8,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "4b33e4a1b9b741959fed1973b2882bade9b205214ef6e0311d5d2e4d47388baf"
+    },
+    {
+      "address": "0031aec0",
+      "class": "MetalBuffer",
+      "kind": "-",
+      "name": ".cxx_destruct",
+      "symbol": "-[MetalBuffer .cxx_destruct]",
+      "kindLabel": "instance method",
+      "file": "MetalBuffer__cxx_destruct_0031aec0.c",
+      "size": 12,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "8575bd75299e7cf1c24a0d3bce41653fc7355360d5248e19c48678433bff668a"
+    },
+    {
+      "address": "0031aecc",
+      "class": "FramebufferDescriptor",
+      "kind": "-",
+      "name": "initWithRenderPassDescriptor:",
+      "symbol": "-[FramebufferDescriptor initWithRenderPassDescriptor:]",
+      "kindLabel": "instance method",
+      "file": "FramebufferDescriptor_initWithRenderPassDescriptor__0031aecc.c",
+      "size": 536,
+      "callers": [
+        "FUN_0031ac28"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 54,
+      "sourceSha256": "7c7abdf38587e34f9635b70db5472ebf5b6dfe9cbb8f74c1def1db63f935d446"
+    },
+    {
+      "address": "0031b170",
+      "class": "FramebufferDescriptor",
+      "kind": "-",
+      "name": "copyWithZone:",
+      "symbol": "-[FramebufferDescriptor copyWithZone:]",
+      "kindLabel": "instance method",
+      "file": "FramebufferDescriptor_copyWithZone__0031b170.c",
+      "size": 212,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 28,
+      "sourceSha256": "2f68887907e03efa274146c3ffab3cbf2b3f789e4b2ab380fd285dae18ed8c98"
+    },
+    {
+      "address": "0031b258",
+      "class": "FramebufferDescriptor",
+      "kind": "-",
+      "name": "hash",
+      "symbol": "-[FramebufferDescriptor hash]",
+      "kindLabel": "instance method",
+      "file": "FramebufferDescriptor_hash_0031b258.c",
+      "size": 52,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "9189b57bdd3c31b048dba6c83e42de5b17dd688b5c5579fdd031b34400254f65"
+    },
+    {
+      "address": "0031b28c",
+      "class": "FramebufferDescriptor",
+      "kind": "-",
+      "name": "isEqual:",
+      "symbol": "-[FramebufferDescriptor isEqual:]",
+      "kindLabel": "instance method",
+      "file": "FramebufferDescriptor_isEqual__0031b28c.c",
+      "size": 300,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 44,
+      "sourceSha256": "c0ec29f53685d04e8b34bf418f3580d5dee7d28cfebcd91c35e0165e5a5e64ba"
+    },
+    {
+      "address": "0031b3d4",
+      "class": "FramebufferDescriptor",
+      "kind": "-",
+      "name": "sampleCount",
+      "symbol": "-[FramebufferDescriptor sampleCount]",
+      "kindLabel": "instance method",
+      "file": "FramebufferDescriptor_sampleCount_0031b3d4.c",
+      "size": 8,
+      "callers": [
+        "copyWithZone:",
+        "isEqual:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "99f941d6b77bfa0da1cb4b4d30b5687b078154ebf5bb87328bb54f861c350f67"
+    },
+    {
+      "address": "0031b3dc",
+      "class": "FramebufferDescriptor",
+      "kind": "-",
+      "name": "setSampleCount:",
+      "symbol": "-[FramebufferDescriptor setSampleCount:]",
+      "kindLabel": "instance method",
+      "file": "FramebufferDescriptor_setSampleCount__0031b3dc.c",
+      "size": 8,
+      "callers": [
+        "copyWithZone:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "08defd4ed1bb083a33a3d5765918b46bb32415849e6ab190a60b43de8c3db9df"
+    },
+    {
+      "address": "0031b3e4",
+      "class": "FramebufferDescriptor",
+      "kind": "-",
+      "name": "colorPixelFormat",
+      "symbol": "-[FramebufferDescriptor colorPixelFormat]",
+      "kindLabel": "instance method",
+      "file": "FramebufferDescriptor_colorPixelFormat_0031b3e4.c",
+      "size": 8,
+      "callers": [
+        "copyWithZone:",
+        "isEqual:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "14900cd1945c004edf63c268bc854f387cd037d6118acb8eec80c069b7eb5173"
+    },
+    {
+      "address": "0031b3ec",
+      "class": "FramebufferDescriptor",
+      "kind": "-",
+      "name": "setColorPixelFormat:",
+      "symbol": "-[FramebufferDescriptor setColorPixelFormat:]",
+      "kindLabel": "instance method",
+      "file": "FramebufferDescriptor_setColorPixelFormat__0031b3ec.c",
+      "size": 8,
+      "callers": [
+        "copyWithZone:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "902afdfb80baefb5ab3e3bd8656a8421d3fd92b172f5ebe076e1888d31b28380"
+    },
+    {
+      "address": "0031b3f4",
+      "class": "FramebufferDescriptor",
+      "kind": "-",
+      "name": "depthPixelFormat",
+      "symbol": "-[FramebufferDescriptor depthPixelFormat]",
+      "kindLabel": "instance method",
+      "file": "FramebufferDescriptor_depthPixelFormat_0031b3f4.c",
+      "size": 8,
+      "callers": [
+        "copyWithZone:",
+        "isEqual:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "00693563cc9d7b266f1e163a4a4c74560610b21f06d49c421e39857041f9a28f"
+    },
+    {
+      "address": "0031b3fc",
+      "class": "FramebufferDescriptor",
+      "kind": "-",
+      "name": "setDepthPixelFormat:",
+      "symbol": "-[FramebufferDescriptor setDepthPixelFormat:]",
+      "kindLabel": "instance method",
+      "file": "FramebufferDescriptor_setDepthPixelFormat__0031b3fc.c",
+      "size": 8,
+      "callers": [
+        "copyWithZone:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "295a58d6a17e8659f2ad4b1e43db7052268f5177464c7fd81e7474065c5fc796"
+    },
+    {
+      "address": "0031b404",
+      "class": "FramebufferDescriptor",
+      "kind": "-",
+      "name": "stencilPixelFormat",
+      "symbol": "-[FramebufferDescriptor stencilPixelFormat]",
+      "kindLabel": "instance method",
+      "file": "FramebufferDescriptor_stencilPixelFormat_0031b404.c",
+      "size": 8,
+      "callers": [
+        "copyWithZone:",
+        "isEqual:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "431c3983f38f0b92085722283c2301e116ee41c30a5a2b94a32d754158acac2a"
+    },
+    {
+      "address": "0031b40c",
+      "class": "FramebufferDescriptor",
+      "kind": "-",
+      "name": "setStencilPixelFormat:",
+      "symbol": "-[FramebufferDescriptor setStencilPixelFormat:]",
+      "kindLabel": "instance method",
+      "file": "FramebufferDescriptor_setStencilPixelFormat__0031b40c.c",
+      "size": 8,
+      "callers": [
+        "copyWithZone:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "9a3f5ead1c663424a7d1083d880baed6f069faa895548a800d6ed69b14a3b6c5"
+    },
+    {
+      "address": "0031b414",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "init",
+      "symbol": "-[MetalContext init]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_init_0031b414.c",
+      "size": 240,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 40,
+      "sourceSha256": "4aec2b2657bc90209c039b44e2df278495d395f2ef1e2eba59acc84798c2b73f"
+    },
+    {
+      "address": "0031b52c",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "makeDeviceObjectsWithDevice:",
+      "symbol": "-[MetalContext makeDeviceObjectsWithDevice:]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_makeDeviceObjectsWithDevice__0031b52c.c",
+      "size": 164,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 25,
+      "sourceSha256": "51234a60fc9550f907b6620563fa31101f35580953a36e5a241baf0ce6df7d8c"
+    },
+    {
+      "address": "0031b604",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "makeFontTextureWithDevice:",
+      "symbol": "-[MetalContext makeFontTextureWithDevice:]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_makeFontTextureWithDevice__0031b604.c",
+      "size": 288,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 49,
+      "sourceSha256": "24d49a65ed9e125f48600e63962626ac6b949a3e325bbb48c5a0f0cbc8634d8b"
+    },
+    {
+      "address": "0031b764",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "dequeueReusableBufferOfLength:device:",
+      "symbol": "-[MetalContext dequeueReusableBufferOfLength:device:]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_dequeueReusableBufferOfLength_device__0031b764.c",
+      "size": 1076,
+      "callers": [
+        "renderDrawData:commandBuffer:commandEncoder:"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 162,
+      "sourceSha256": "4d12033d148b081e582c8bd8cd68a7d4a52e4de00bae923b542f2411c4969ea7"
+    },
+    {
+      "address": "0031bc50",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "enqueueReusableBuffer:",
+      "symbol": "-[MetalContext enqueueReusableBuffer:]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_enqueueReusableBuffer__0031bc50.c",
+      "size": 172,
+      "callers": [
+        "renderDrawData:commandBuffer:commandEncoder:"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 27,
+      "sourceSha256": "6aab77aaf5026e35dfa491b7add786d6aa5f3c613453d97338b5d8855b069ad3"
+    },
+    {
+      "address": "0031bd24",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "renderPipelineStateForFrameAndDevice:",
+      "symbol": "-[MetalContext renderPipelineStateForFrameAndDevice:]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_renderPipelineStateForFrameAndDevice__0031bd24.c",
+      "size": 348,
+      "callers": [
+        "renderDrawData:commandBuffer:commandEncoder:"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 39,
+      "sourceSha256": "aed3b72a9e759b1df0d74f5dd4c5bea218cdf1958083904f6870be12e8886745"
+    },
+    {
+      "address": "0031beec",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "_renderPipelineStateForFramebufferDescriptor:device:",
+      "symbol": "-[MetalContext _renderPipelineStateForFramebufferDescriptor:device:]",
+      "kindLabel": "instance method",
+      "file": "MetalContext__renderPipelineStateForFramebufferDescriptor_device__0031beec.c",
+      "size": 2368,
+      "callers": [
+        "renderPipelineStateForFrameAndDevice:"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 159,
+      "sourceSha256": "22e0828e7ae6526442c9b324dc3c3e2b9915bbbbb0e8592b5c904e4d3b7d35f9"
+    },
+    {
+      "address": "0031c9e4",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "emptyRenderPipelineStateCache",
+      "symbol": "-[MetalContext emptyRenderPipelineStateCache]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_emptyRenderPipelineStateCache_0031c9e4.c",
+      "size": 64,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 22,
+      "sourceSha256": "1d35e7f6f4204054375ad660d585ee86433f621cdfea49b6833ca734d2e5d3fa"
+    },
+    {
+      "address": "0031ca38",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "setupRenderState:commandBuffer:commandEncoder:renderPipelineState:vertexBuffer:vertexBufferOffset:",
+      "symbol": "-[MetalContext setupRenderState:commandBuffer:commandEncoder:renderPipelineState:vertexBuffer:vertexBufferOffset:]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_setupRenderState_commandBuffer_commandEncoder_renderPipelineState_vertexBuffer_vertexBu_0031ca38.c",
+      "size": 540,
+      "callers": [
+        "renderDrawData:commandBuffer:commandEncoder:"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 77,
+      "sourceSha256": "1b08b76e0802ba7d4061a68c6322861ef1d793334ef1b09493367035463fbec3"
+    },
+    {
+      "address": "0031cc9c",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "renderDrawData:commandBuffer:commandEncoder:",
+      "symbol": "-[MetalContext renderDrawData:commandBuffer:commandEncoder:]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_renderDrawData_commandBuffer_commandEncoder__0031cc9c.c",
+      "size": 1408,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 198,
+      "sourceSha256": "55dc0eee0718ac5af0265282076aaf77120180325c708eb4057054a38b63fa49"
+    },
+    {
+      "address": "0031d438",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "depthStencilState",
+      "symbol": "-[MetalContext depthStencilState]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_depthStencilState_0031d438.c",
+      "size": 8,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "dc94bc01fc6c577983e79c1f596dcc15aac1d9de0c7b84127449a9009eb7f3d3"
+    },
+    {
+      "address": "0031d440",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "setDepthStencilState:",
+      "symbol": "-[MetalContext setDepthStencilState:]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_setDepthStencilState__0031d440.c",
+      "size": 12,
+      "callers": [
+        "makeDeviceObjectsWithDevice:"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "2b94fb83ba024a728534c9b423001d1090598f3a98dc235e3ec161457365e5f9"
+    },
+    {
+      "address": "0031d44c",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "framebufferDescriptor",
+      "symbol": "-[MetalContext framebufferDescriptor]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_framebufferDescriptor_0031d44c.c",
+      "size": 8,
+      "callers": [
+        "renderPipelineStateForFrameAndDevice:",
+        "_renderPipelineStateForFramebufferDescriptor:device:"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "ce45167bb33c025da3328e80875105891269db26c065db9a7341bd889dfb7400"
+    },
+    {
+      "address": "0031d454",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "setFramebufferDescriptor:",
+      "symbol": "-[MetalContext setFramebufferDescriptor:]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_setFramebufferDescriptor__0031d454.c",
+      "size": 12,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "584f5cf8ed04cdef4e5ca270bdc8d414e93ae9f9b3d33998b0c3792fd050a12f"
+    },
+    {
+      "address": "0031d460",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "renderPipelineStateCache",
+      "symbol": "-[MetalContext renderPipelineStateCache]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_renderPipelineStateCache_0031d460.c",
+      "size": 8,
+      "callers": [
+        "renderPipelineStateForFrameAndDevice:",
+        "emptyRenderPipelineStateCache"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "46c9aea6a0b4a573b0a7872d972d874278fc0c5c0297a7567494e8fcee828425"
+    },
+    {
+      "address": "0031d468",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "setRenderPipelineStateCache:",
+      "symbol": "-[MetalContext setRenderPipelineStateCache:]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_setRenderPipelineStateCache__0031d468.c",
+      "size": 12,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "83a4024979dac586b61f476645d91448194aa7c7567fb5fdb02dd7e9d615aa67"
+    },
+    {
+      "address": "0031d474",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "fontTexture",
+      "symbol": "-[MetalContext fontTexture]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_fontTexture_0031d474.c",
+      "size": 8,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "25e517c62bd4f52cc7fcfb5c6be6aaae90f50f1d101f6e947713cca8097a54da"
+    },
+    {
+      "address": "0031d47c",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "setFontTexture:",
+      "symbol": "-[MetalContext setFontTexture:]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_setFontTexture__0031d47c.c",
+      "size": 12,
+      "callers": [
+        "makeFontTextureWithDevice:"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "ec15c6d381b554acb9aa2dd9ddf523f0fb7d2919684f0a2965b00bae4b61dd95"
+    },
+    {
+      "address": "0031d488",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "bufferCache",
+      "symbol": "-[MetalContext bufferCache]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_bufferCache_0031d488.c",
+      "size": 8,
+      "callers": [
+        "enqueueReusableBuffer:",
+        "dequeueReusableBufferOfLength:device:"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "aece3582f992d8852094178713dd2678689309354a5f15d9c213f202686b162e"
+    },
+    {
+      "address": "0031d490",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "setBufferCache:",
+      "symbol": "-[MetalContext setBufferCache:]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_setBufferCache__0031d490.c",
+      "size": 12,
+      "callers": [
+        "dequeueReusableBufferOfLength:device:"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "43bc80cb04a02cc4300bcac4ba8a47717011de12e02a23f112724d041e359715"
+    },
+    {
+      "address": "0031d49c",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "lastBufferCachePurge",
+      "symbol": "-[MetalContext lastBufferCachePurge]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_lastBufferCachePurge_0031d49c.c",
+      "size": 8,
+      "callers": [
+        "dequeueReusableBufferOfLength:device:"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "60c08a453c477c3412c7a88b5f029fbb168c0eed06238651d883e79667c8b858"
+    },
+    {
+      "address": "0031d4a4",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": "setLastBufferCachePurge:",
+      "symbol": "-[MetalContext setLastBufferCachePurge:]",
+      "kindLabel": "instance method",
+      "file": "MetalContext_setLastBufferCachePurge__0031d4a4.c",
+      "size": 8,
+      "callers": [
+        "dequeueReusableBufferOfLength:device:"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "bf1c91fc53c5e5a31fac3acc5769d510d4c64ad503f1f4d3739db92bbe92f3e0"
+    },
+    {
+      "address": "0031d4ac",
+      "class": "MetalContext",
+      "kind": "-",
+      "name": ".cxx_destruct",
+      "symbol": "-[MetalContext .cxx_destruct]",
+      "kindLabel": "instance method",
+      "file": "MetalContext__cxx_destruct_0031d4ac.c",
+      "size": 84,
+      "callers": [],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 21,
+      "sourceSha256": "013d1478ba652d358958b69e75240950da79b41716c5eef772f7d888bfd001d4"
+    },
+    {
+      "address": "0031ee98",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_0031ee98",
+      "symbol": "FUN_0031ee98",
+      "kindLabel": "function",
+      "file": "FUN_0031ee98_0031ee98.c",
+      "size": 552,
+      "callers": [
+        "FUN_0032b3d4"
+      ],
+      "keywords": [
+        "esp:whitespaceAndNewlineCharacterSet",
+        "esp:sendSynchronousRequest:returningResponse:error:"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 62,
+      "sourceSha256": "21d272240efcde70f57e9ff452fd28458db11308a3086526793d10c2ae044265"
+    },
+    {
+      "address": "0031f274",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": "touchesBegan:withEvent:",
+      "symbol": "-[ThorneDraggableButton touchesBegan:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton_touchesBegan_withEvent__0031f274.c",
+      "size": 300,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 66,
+      "sourceSha256": "7bdd525f8f6500fc61127328906f64956ba5113052110d8273c97f74ed722db2"
+    },
+    {
+      "address": "0031f3c4",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": "touchesMoved:withEvent:",
+      "symbol": "-[ThorneDraggableButton touchesMoved:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton_touchesMoved_withEvent__0031f3c4.c",
+      "size": 672,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 115,
+      "sourceSha256": "73a278f0cfa93134b751ef7a4b1fa25e468b96766a0ea416b3a75e93fa3daed1"
+    },
+    {
+      "address": "0031f6d8",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": "touchesEnded:withEvent:",
+      "symbol": "-[ThorneDraggableButton touchesEnded:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton_touchesEnded_withEvent__0031f6d8.c",
+      "size": 616,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 70,
+      "sourceSha256": "8757bb106251e72a7208cc7ce4fa11a3f666e917da7125097641c7ea768505b4"
+    },
+    {
+      "address": "0031f9fc",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": "touchesCancelled:withEvent:",
+      "symbol": "-[ThorneDraggableButton touchesCancelled:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton_touchesCancelled_withEvent__0031f9fc.c",
+      "size": 136,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 31,
+      "sourceSha256": "e22c32c8ab5cc9b2a3f0b4aeb3ef5b6570181f87d36841c4c6342a7db197ca40"
+    },
+    {
+      "address": "0031fad0",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": "touchStartPoint",
+      "symbol": "-[ThorneDraggableButton touchStartPoint]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton_touchStartPoint_0031fad0.c",
+      "size": 20,
+      "callers": [
+        "touchesMoved:withEvent:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "86c2f9e1775f3736f625daf7ef1c37dd7c97d1ca6b9e9cd83c3097b5b3cb9156"
+    },
+    {
+      "address": "0031fae4",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": "setTouchStartPoint:",
+      "symbol": "-[ThorneDraggableButton setTouchStartPoint:]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton_setTouchStartPoint__0031fae4.c",
+      "size": 20,
+      "callers": [
+        "touchesBegan:withEvent:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 20,
+      "sourceSha256": "167c83cc16e3dbc9a4653276a81a39b6d72476c719ec47132f3110cf0e454d43"
+    },
+    {
+      "address": "0031faf8",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": "startCenter",
+      "symbol": "-[ThorneDraggableButton startCenter]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton_startCenter_0031faf8.c",
+      "size": 20,
+      "callers": [
+        "touchesMoved:withEvent:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "451ea0c356a37df7ef409f14c3669b77d769330141e83a0542f20365a8ef9b78"
+    },
+    {
+      "address": "0031fb0c",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": "setStartCenter:",
+      "symbol": "-[ThorneDraggableButton setStartCenter:]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton_setStartCenter__0031fb0c.c",
+      "size": 20,
+      "callers": [
+        "touchesBegan:withEvent:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 20,
+      "sourceSha256": "b1013c06004b4726df99f6a5a291c0d8cb67505bbbff95dc7d5e06b9b1ab0396"
+    },
+    {
+      "address": "0031fb20",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": "isDragging",
+      "symbol": "-[ThorneDraggableButton isDragging]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton_isDragging_0031fb20.c",
+      "size": 16,
+      "callers": [
+        "touchesMoved:withEvent:",
+        "touchesEnded:withEvent:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "1601fbd86c6f42424b222b8e0531fbd0bba40508a5be54c8aaf936d49054b8f2"
+    },
+    {
+      "address": "0031fb30",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": "setIsDragging:",
+      "symbol": "-[ThorneDraggableButton setIsDragging:]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton_setIsDragging__0031fb30.c",
+      "size": 16,
+      "callers": [
+        "touchesBegan:withEvent:",
+        "touchesCancelled:withEvent:",
+        "touchesMoved:withEvent:",
+        "touchesEnded:withEvent:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "0ece452f5c5ab542d270b642445fcc7b1a10f752531969facc97db8046426d3b"
+    },
+    {
+      "address": "0031fb40",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": "tapBlock",
+      "symbol": "-[ThorneDraggableButton tapBlock]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton_tapBlock_0031fb40.c",
+      "size": 16,
+      "callers": [
+        "touchesEnded:withEvent:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "12cd59079787f116bc53d7fd6ead54da7a83e42eb59836bbe23d530fa2c4ef22"
+    },
+    {
+      "address": "0031fb50",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": "setTapBlock:",
+      "symbol": "-[ThorneDraggableButton setTapBlock:]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton_setTapBlock__0031fb50.c",
+      "size": 12,
+      "callers": [
+        "FUN_00347c30"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 18,
+      "sourceSha256": "5cc6fc1ee6e7968641ecff4b40d62a082f330b5e9eb198ba0f151dc5dfe59002"
+    },
+    {
+      "address": "0031fb5c",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": "positionKey",
+      "symbol": "-[ThorneDraggableButton positionKey]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton_positionKey_0031fb5c.c",
+      "size": 16,
+      "callers": [
+        "touchesEnded:withEvent:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "d579d4f883a06edb608ef5e0343fc634d3f69ac04056d4e164223d6a6b6a238c"
+    },
+    {
+      "address": "0031fb6c",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": "setPositionKey:",
+      "symbol": "-[ThorneDraggableButton setPositionKey:]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton_setPositionKey__0031fb6c.c",
+      "size": 12,
+      "callers": [
+        "FUN_00347c30"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 18,
+      "sourceSha256": "39db22764d9bcba2627e10dd5a6157d2ff58e376d742f75c0ffd3c8f9682b5cf"
+    },
+    {
+      "address": "0031fb78",
+      "class": "ThorneDraggableButton",
+      "kind": "-",
+      "name": ".cxx_destruct",
+      "symbol": "-[ThorneDraggableButton .cxx_destruct]",
+      "kindLabel": "instance method",
+      "file": "ThorneDraggableButton__cxx_destruct_0031fb78.c",
+      "size": 64,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 18,
+      "sourceSha256": "aae1908752e7c62790f23504a7033ac4b78f9ec364ffb3c7dc100191f20eec5f"
+    },
+    {
+      "address": "00325b74",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_00325b74",
+      "symbol": "FUN_00325b74",
+      "kindLabel": "function",
+      "file": "FUN_00325b74_00325b74.c",
+      "size": 436,
+      "callers": [
+        "FUN_00326158",
+        "FUN_00326394"
+      ],
+      "keywords": [
+        "esp:whitespaceAndNewlineCharacterSet"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 50,
+      "sourceSha256": "c83cc62d57cd6ce64b30089f4dccf41544871890c6a18f44d0dfe04a95c32f47"
+    },
+    {
+      "address": "003276e0",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_003276e0",
+      "symbol": "FUN_003276e0",
+      "kindLabel": "function",
+      "file": "FUN_003276e0_003276e0.c",
+      "size": 3032,
+      "callers": [
+        "FUN_003275e0"
+      ],
+      "keywords": [
+        "SAVAGE:SAVAGEWIZARD_ITEM_SWAP"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 378,
+      "sourceSha256": "0f685562aa7d8798830e2f049359cf0234494b925baff4a1dc86335625b77601"
+    },
+    {
+      "address": "0032f2e4",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "initImageTexture:",
+      "symbol": "-[ImGuiDrawView initImageTexture:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_initImageTexture__0032f2e4.c",
+      "size": 4468,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 178,
+      "sourceSha256": "4cd0fe8bace415cb00487291804940b339e7301c5c245ed96fec88cfddc634fd"
+    },
+    {
+      "address": "0033046c",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "addHeroTexture:heroID:base64Data:",
+      "symbol": "-[ImGuiDrawView addHeroTexture:heroID:base64Data:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_addHeroTexture_heroID_base64Data__0033046c.c",
+      "size": 260,
+      "callers": [
+        "initImageTexture:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 35,
+      "sourceSha256": "df86d4b93e6c9db61d9729d2ef8380b3148148b8a50132e99c32f9659faf409b"
+    },
+    {
+      "address": "003305c0",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "addHeroTexture:heroName:base64Data:",
+      "symbol": "-[ImGuiDrawView addHeroTexture:heroName:base64Data:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_addHeroTexture_heroName_base64Data__003305c0.c",
+      "size": 1204,
+      "callers": [
+        "initImageTexture:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 51,
+      "sourceSha256": "97dd21730637033708cd761f330de053cd0c380a4f7ba31ad8a53c6d76ae9d0b"
+    },
+    {
+      "address": "00330bfc",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "initSkillTextures:",
+      "symbol": "-[ImGuiDrawView initSkillTextures:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_initSkillTextures__00330bfc.c",
+      "size": 1144,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 55,
+      "sourceSha256": "047050f6564965344052d176ed33afc93e7604469cbaca7a660423c00fad0474"
+    },
+    {
+      "address": "00331088",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "addSkillTexture:SkillCDID:base64Data:",
+      "symbol": "-[ImGuiDrawView addSkillTexture:SkillCDID:base64Data:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_addSkillTexture_SkillCDID_base64Data__00331088.c",
+      "size": 284,
+      "callers": [
+        "initSkillTextures:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 37,
+      "sourceSha256": "9efb162fa37ccc01f1300688f1da0e285e84cc6b12ac88b69d0382f97749b69f"
+    },
+    {
+      "address": "003311f4",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "loadImageTexture:data:",
+      "symbol": "-[ImGuiDrawView loadImageTexture:data:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_loadImageTexture_data__003311f4.c",
+      "size": 40,
+      "callers": [
+        "addHeroTexture:heroID:base64Data:",
+        "addHeroTexture:heroName:base64Data:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 22,
+      "sourceSha256": "d4a56f29c496e590859b5690a45ca6865fb6585e82d4ade686de071970de7bf5"
+    },
+    {
+      "address": "0033121c",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "loadImageTexture:data:maskHealIcon:",
+      "symbol": "-[ImGuiDrawView loadImageTexture:data:maskHealIcon:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_loadImageTexture_data_maskHealIcon__0033121c.c",
+      "size": 572,
+      "callers": [
+        "addSkillTexture:SkillCDID:base64Data:",
+        "loadImageTexture:data:"
+      ],
+      "keywords": [],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 100,
+      "sourceSha256": "789a5a10b4bc120e20948d0ade52e8e2acd2f2b976ea1de0428789f820194ede"
+    },
+    {
+      "address": "003394e4",
+      "class": "ImGuiDrawView",
+      "kind": "+",
+      "name": "AutoUpdateHook",
+      "symbol": "+[ImGuiDrawView AutoUpdateHook]",
+      "kindLabel": "class method",
+      "file": "ImGuiDrawView_cls_AutoUpdateHook_003394e4.c",
+      "size": 40,
+      "callers": [
+        "FUN_002a9a98"
+      ],
+      "keywords": [],
+      "tags": [
+        "auto"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 19,
+      "sourceSha256": "7ec9bd7208318b680f298a99fa8abd6dc84d83fc3d16765905d22c2afe09df2b"
+    },
+    {
+      "address": "0033d2bc",
+      "class": "ImGuiDrawView",
+      "kind": "+",
+      "name": "AutoLoadAnti",
+      "symbol": "+[ImGuiDrawView AutoLoadAnti]",
+      "kindLabel": "class method",
+      "file": "ImGuiDrawView_cls_AutoLoadAnti_0033d2bc.c",
+      "size": 40,
+      "callers": [
+        "FUN_002a9a98"
+      ],
+      "keywords": [],
+      "tags": [
+        "auto"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 19,
+      "sourceSha256": "b280b29d549644b300b4aee5fd274b7e5107a7d415b422abdbf62b8d451e3b56"
+    },
+    {
+      "address": "0033ea9c",
+      "class": "ImGuiDrawView",
+      "kind": "+",
+      "name": "initoffset",
+      "symbol": "+[ImGuiDrawView initoffset]",
+      "kindLabel": "class method",
+      "file": "ImGuiDrawView_cls_initoffset_0033ea9c.c",
+      "size": 912,
+      "callers": [
+        "drawInMTKView:",
+        "FUN_002a9a98"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 201,
+      "sourceSha256": "8541d3e8a94d10df8a0e2dcbd89e0d5b9a5f6c496a1a27c7eee295608e782832"
+    },
+    {
+      "address": "0033ee2c",
+      "class": "ImGuiDrawView",
+      "kind": "+",
+      "name": "LuuChucNang",
+      "symbol": "+[ImGuiDrawView LuuChucNang]",
+      "kindLabel": "class method",
+      "file": "ImGuiDrawView_cls_LuuChucNang_0033ee2c.c",
+      "size": 4240,
+      "callers": [
+        "toggleFloatingControl:",
+        "drawInMTKView:"
+      ],
+      "keywords": [],
+      "tags": [
+        "aim",
+        "esp",
+        "skin",
+        "auto"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 176,
+      "sourceSha256": "0c8041e9537d934b42e115ff15d6dd29e3d281b93b8b424436bfcb422b26f907"
+    },
+    {
+      "address": "0033fff4",
+      "class": "ImGuiDrawView",
+      "kind": "+",
+      "name": "LoadChucNang",
+      "symbol": "+[ImGuiDrawView LoadChucNang]",
+      "kindLabel": "class method",
+      "file": "ImGuiDrawView_cls_LoadChucNang_0033fff4.c",
+      "size": 40,
+      "callers": [
+        "FUN_002a9a98"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 19,
+      "sourceSha256": "64af644237aff9046b30790cc10d54b2feb3ad687f10fd70e1294089647ce4d5"
+    },
+    {
+      "address": "003415dc",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "syncFloatingButton:enabled:active:control:title:window:",
+      "symbol": "-[ImGuiDrawView syncFloatingButton:enabled:active:control:title:window:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_syncFloatingButton_enabled_active_control_title_window__003415dc.c",
+      "size": 1624,
+      "callers": [
+        "syncFloatingControls"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 117,
+      "sourceSha256": "5cdc8185b5d8b947fae65b7bed15db00af658fcadcd2170e7fde8984a102d7ea"
+    },
+    {
+      "address": "003421c8",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "dealloc",
+      "symbol": "-[ImGuiDrawView dealloc]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_dealloc_003421c8.c",
+      "size": 152,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 27,
+      "sourceSha256": "45a7a86f436dc509ff798931a9898c320c5c6b20850b21507c8f889542533338"
+    },
+    {
+      "address": "0034228c",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "syncFloatingControls",
+      "symbol": "-[ImGuiDrawView syncFloatingControls]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_syncFloatingControls_0034228c.c",
+      "size": 608,
+      "callers": [
+        "toggleFloatingControl:",
+        "drawInMTKView:"
+      ],
+      "keywords": [
+        "savagewizard:savagewizardAimButton",
+        "Savage:setSavagewizardAimButton:",
+        "savagewizard:savagewizardPunishButton",
+        "Savage:setSavagewizardPunishButton:",
+        "savagewizard:savagewizardBuyButton",
+        "Savage:setSavagewizardBuyButton:",
+        "savagewizard:savagewizardFloButton",
+        "Savage:setSavagewizardFloButton:"
+      ],
+      "tags": [
+        "aim"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 43,
+      "sourceSha256": "16ade3df8bc8a25fdc690a606cde3886b9e82ecb7b0b25e45dfa2216feedcab7"
+    },
+    {
+      "address": "0034254c",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "toggleFloatingControl:",
+      "symbol": "-[ImGuiDrawView toggleFloatingControl:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_toggleFloatingControl__0034254c.c",
+      "size": 124,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 25,
+      "sourceSha256": "3933ed5e1bb6990074e91e7b9ce746bb46e26f24e6ca1382c24e60c12b40a017"
+    },
+    {
+      "address": "003425dc",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "dragFloatingControl:",
+      "symbol": "-[ImGuiDrawView dragFloatingControl:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_dragFloatingControl__003425dc.c",
+      "size": 636,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 66,
+      "sourceSha256": "3739945463cca9d2d4fcbf0f09e941e1d0ff80bf11b6abab3bedc3a6c1fef29f"
+    },
+    {
+      "address": "003428d8",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "loadSAVAGEWIZARDThemeTextures",
+      "symbol": "-[ImGuiDrawView loadSAVAGEWIZARDThemeTextures]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_loadSAVAGEWIZARDThemeTextures_003428d8.c",
+      "size": 676,
+      "callers": [],
+      "keywords": [
+        "SAVAGE:setSAVAGEWIZARDThemeTextures:"
+      ],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 95,
+      "sourceSha256": "5f84ad2ca213337870e48ff5d5de354d65f7120297b64592ccfbf64e6caf735b"
+    },
+    {
+      "address": "00342c04",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "initWithNibName:bundle:",
+      "symbol": "-[ImGuiDrawView initWithNibName:bundle:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_initWithNibName_bundle__00342c04.c",
+      "size": 784,
+      "callers": [],
+      "keywords": [
+        "SAVAGE:loadSAVAGEWIZARDThemeTextures"
+      ],
+      "tags": [
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 93,
+      "sourceSha256": "8c79f4b12cecc0be9c9db255893203acdc5603c6a8f703db5abf52982f939f10"
+    },
+    {
+      "address": "00342f50",
+      "class": "ImGuiDrawView",
+      "kind": "+",
+      "name": "showChange:",
+      "symbol": "+[ImGuiDrawView showChange:]",
+      "kindLabel": "class method",
+      "file": "ImGuiDrawView_cls_showChange__00342f50.c",
+      "size": 12,
+      "callers": [
+        "setupStreamHide",
+        "showMenu",
+        "hideMenu",
+        "show",
+        "hide"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "b19ac6aef931d95aa43bf2aa64477473ac7f4b310a0c0b052428a4441f4c7a5b"
+    },
+    {
+      "address": "00342f5c",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "mtkView",
+      "symbol": "-[ImGuiDrawView mtkView]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_mtkView_00342f5c.c",
+      "size": 12,
+      "callers": [
+        "viewDidLoad"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 18,
+      "sourceSha256": "8e015b0093416756f89ff087f1da27164c6868edc0c8b2bed754841019f3043f"
+    },
+    {
+      "address": "00342f68",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "loadView",
+      "symbol": "-[ImGuiDrawView loadView]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_loadView_00342f68.c",
+      "size": 524,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 51,
+      "sourceSha256": "a63217a9fea76d7fdc36fce02490792462a5fdfc3ab68e6db122822dbaa50c59"
+    },
+    {
+      "address": "0034320c",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "viewDidLoad",
+      "symbol": "-[ImGuiDrawView viewDidLoad]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_viewDidLoad_0034320c.c",
+      "size": 1684,
+      "callers": [],
+      "keywords": [
+        "Savage:setSavagewizardYueIcon:"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 83,
+      "sourceSha256": "db9846ce0849ec3cc55191f230d8c7a48eb3dadc16557242c580deb56bef485a"
+    },
+    {
+      "address": "0034394c",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "updateIOWithTouchEvent:",
+      "symbol": "-[ImGuiDrawView updateIOWithTouchEvent:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_updateIOWithTouchEvent__0034394c.c",
+      "size": 532,
+      "callers": [
+        "touchesBegan:withEvent:",
+        "touchesMoved:withEvent:",
+        "touchesCancelled:withEvent:",
+        "touchesEnded:withEvent:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 108,
+      "sourceSha256": "a538ee4c3ac80bd3b3ad9ceec5ff42684fbceb7c3dc27c578d48f07889f3a8a0"
+    },
+    {
+      "address": "00343bb0",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "touchesBegan:withEvent:",
+      "symbol": "-[ImGuiDrawView touchesBegan:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_touchesBegan_withEvent__00343bb0.c",
+      "size": 32,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "9b487fb62866257335d1aab0d7f63239c94a2268b44751c154fe3f71ab249042"
+    },
+    {
+      "address": "00343bd0",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "touchesMoved:withEvent:",
+      "symbol": "-[ImGuiDrawView touchesMoved:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_touchesMoved_withEvent__00343bd0.c",
+      "size": 32,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "05007b95fc8ca74ad314ab5a079ef934ec4f719df6477f34c77829b6051daf1d"
+    },
+    {
+      "address": "00343bf0",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "touchesCancelled:withEvent:",
+      "symbol": "-[ImGuiDrawView touchesCancelled:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_touchesCancelled_withEvent__00343bf0.c",
+      "size": 32,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "bd8f5c740bea4aef0846eb38eb04c5d48a80b3a672522d019adaf40551719d2e"
+    },
+    {
+      "address": "00343c10",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "touchesEnded:withEvent:",
+      "symbol": "-[ImGuiDrawView touchesEnded:withEvent:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_touchesEnded_withEvent__00343c10.c",
+      "size": 32,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "cd1bce38fca9b61a8281e549e44f90655a10deef9cd7250b17208523753d73fb"
+    },
+    {
+      "address": "00343c30",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "drawInMTKView:",
+      "symbol": "-[ImGuiDrawView drawInMTKView:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_drawInMTKView__00343c30.c",
+      "size": 10120,
+      "callers": [],
+      "keywords": [
+        "esp:instancesRespondToSelector:",
+        "SAVAGE:SAVAGEWIZARDThemeTextures",
+        "savagewizard:savagewizardYueIcon",
+        "ESP:Enable ESP",
+        "aim:##aim-range",
+        "aim:##aim-sensitivity",
+        "Skin:Unlock Skins",
+        "Skin:Full Skin",
+        "skin:Saved skin #"
+      ],
+      "tags": [
+        "aim",
+        "esp",
+        "skin",
+        "auto",
+        "metal"
+      ],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 1331,
+      "sourceSha256": "7b36a0b0cb4733323fdfc1029b2f416ecaf2f0c7d1925abc42d54598ac85c300"
+    },
+    {
+      "address": "00347214",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "mtkView:drawableSizeWillChange:",
+      "symbol": "-[ImGuiDrawView mtkView:drawableSizeWillChange:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_mtkView_drawableSizeWillChange__00347214.c",
+      "size": 4,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "b8b7372e4e6fa4fdd266414f8b5a988be56f6fc58a7dc0432960e0708dcdb7c3"
+    },
+    {
+      "address": "00347218",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "savagewizardAimButton",
+      "symbol": "-[ImGuiDrawView savagewizardAimButton]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_savagewizardAimButton_00347218.c",
+      "size": 16,
+      "callers": [
+        "syncFloatingControls"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "f6037d85e9e3c5268358d6bd2fc86056fd067cf05589c180675c33b0e26db817"
+    },
+    {
+      "address": "00347228",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setSavagewizardAimButton:",
+      "symbol": "-[ImGuiDrawView setSavagewizardAimButton:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setSavagewizardAimButton__00347228.c",
+      "size": 20,
+      "callers": [
+        "syncFloatingControls"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "435e268da3ae5826e80a8784a681370247154006fe0efc266529bd3def7de052"
+    },
+    {
+      "address": "0034723c",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "savagewizardPunishButton",
+      "symbol": "-[ImGuiDrawView savagewizardPunishButton]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_savagewizardPunishButton_0034723c.c",
+      "size": 16,
+      "callers": [
+        "syncFloatingControls"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "d2a644e47a31554fefbb5a23e4bbb5f6913e6f417f1e8a6330602976966a2d56"
+    },
+    {
+      "address": "0034724c",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setSavagewizardPunishButton:",
+      "symbol": "-[ImGuiDrawView setSavagewizardPunishButton:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setSavagewizardPunishButton__0034724c.c",
+      "size": 20,
+      "callers": [
+        "syncFloatingControls"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "d7fb0341b9dab94e0d83524b6ebe471fae314ff34e5f02e7b47f78894690cd61"
+    },
+    {
+      "address": "00347260",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "savagewizardBuyButton",
+      "symbol": "-[ImGuiDrawView savagewizardBuyButton]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_savagewizardBuyButton_00347260.c",
+      "size": 16,
+      "callers": [
+        "syncFloatingControls"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "b1074a30d7ef24fe472f0f44a219cfe54fd2a42723b529be5f1b8d7d832d5973"
+    },
+    {
+      "address": "00347270",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setSavagewizardBuyButton:",
+      "symbol": "-[ImGuiDrawView setSavagewizardBuyButton:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setSavagewizardBuyButton__00347270.c",
+      "size": 20,
+      "callers": [
+        "syncFloatingControls"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "aa3b4268e972d583c7c90357947ad4abd5b3eb7baec13d7d1c4b3ed51b7f59d1"
+    },
+    {
+      "address": "00347284",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "savagewizardFloButton",
+      "symbol": "-[ImGuiDrawView savagewizardFloButton]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_savagewizardFloButton_00347284.c",
+      "size": 16,
+      "callers": [
+        "syncFloatingControls"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "622b02c233c56d240fbe1e07b1f803114439d39fa76c82d00a83994fc4b9a2d8"
+    },
+    {
+      "address": "00347294",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setSavagewizardFloButton:",
+      "symbol": "-[ImGuiDrawView setSavagewizardFloButton:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setSavagewizardFloButton__00347294.c",
+      "size": 20,
+      "callers": [
+        "syncFloatingControls"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "8a775f3599bc6e38c917b6961dd68ac3276cdf48274a89cc1531e5754414eb30"
+    },
+    {
+      "address": "003472a8",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "SAVAGEWIZARDThemeTextures",
+      "symbol": "-[ImGuiDrawView SAVAGEWIZARDThemeTextures]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_SAVAGEWIZARDThemeTextures_003472a8.c",
+      "size": 16,
+      "callers": [
+        "drawInMTKView:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "733eb7c87e915a0e01dc50561ad70849894fd655c8adac1046e8a5b8ad9774bc"
+    },
+    {
+      "address": "003472b8",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setSAVAGEWIZARDThemeTextures:",
+      "symbol": "-[ImGuiDrawView setSAVAGEWIZARDThemeTextures:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setSAVAGEWIZARDThemeTextures__003472b8.c",
+      "size": 12,
+      "callers": [
+        "loadSAVAGEWIZARDThemeTextures"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 18,
+      "sourceSha256": "121f5dcb8b6afe82f165e94fee3efa40c0b240bfd6d2e5094a3ae994582a11dc"
+    },
+    {
+      "address": "003472c4",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "savagewizardYueIcon",
+      "symbol": "-[ImGuiDrawView savagewizardYueIcon]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_savagewizardYueIcon_003472c4.c",
+      "size": 16,
+      "callers": [
+        "drawInMTKView:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "b3999a77ee81f85fdf35b155cf119b9dad77e42b381a069521a74bbf4b87e4a1"
+    },
+    {
+      "address": "003472d4",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setSavagewizardYueIcon:",
+      "symbol": "-[ImGuiDrawView setSavagewizardYueIcon:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setSavagewizardYueIcon__003472d4.c",
+      "size": 20,
+      "callers": [
+        "viewDidLoad"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "f3b55bb70772e39b7c4b141f0a263d3ef3368dee443d1a541f24b661acea6947"
+    },
+    {
+      "address": "003472e8",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "device",
+      "symbol": "-[ImGuiDrawView device]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_device_003472e8.c",
+      "size": 16,
+      "callers": [
+        "loadSAVAGEWIZARDThemeTextures",
+        "viewDidLoad"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "f778973bb6e9c064d615771048430d0b715ee8e3e9823c005add11b23cbb4406"
+    },
+    {
+      "address": "003472f8",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setDevice:",
+      "symbol": "-[ImGuiDrawView setDevice:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setDevice__003472f8.c",
+      "size": 20,
+      "callers": [
+        "viewDidLoad"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "9c7cdb51f08cfeaf440152c6edd1e4bca5e0856a17b80da56a028fba0c3ab5d4"
+    },
+    {
+      "address": "0034730c",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "commandQueue",
+      "symbol": "-[ImGuiDrawView commandQueue]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_commandQueue_0034730c.c",
+      "size": 16,
+      "callers": [
+        "drawInMTKView:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "d2ee4d768298bc6038ed907cca36ed3264231644b44a5f5c11f241bd2d8280dd"
+    },
+    {
+      "address": "0034731c",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setCommandQueue:",
+      "symbol": "-[ImGuiDrawView setCommandQueue:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setCommandQueue__0034731c.c",
+      "size": 20,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "698dde3589aaf4837498d18eee139e58b116c314dca5f9b18d2d40cb678c6d57"
+    },
+    {
+      "address": "00347330",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "renderSlots",
+      "symbol": "-[ImGuiDrawView renderSlots]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_renderSlots_00347330.c",
+      "size": 16,
+      "callers": [
+        "drawInMTKView:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "49c121e61fb75932356f7a76427bc18c0371441b8638dd9df47f1e357b756d90"
+    },
+    {
+      "address": "00347340",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setRenderSlots:",
+      "symbol": "-[ImGuiDrawView setRenderSlots:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setRenderSlots__00347340.c",
+      "size": 20,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "2ab464b322f10616451050a3491e6536a16b3f0f295befb4c703eedcc02119a5"
+    },
+    {
+      "address": "00347354",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "lastFrameTime",
+      "symbol": "-[ImGuiDrawView lastFrameTime]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_lastFrameTime_00347354.c",
+      "size": 16,
+      "callers": [
+        "drawInMTKView:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "5f8486de345d47888c6341646486e4608d0a03cd86163c24d578200d370b0625"
+    },
+    {
+      "address": "00347364",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setLastFrameTime:",
+      "symbol": "-[ImGuiDrawView setLastFrameTime:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setLastFrameTime__00347364.c",
+      "size": 16,
+      "callers": [
+        "drawInMTKView:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 16,
+      "sourceSha256": "a95fa762418c1b242de08c0379b62dcfe9c5f22fa6f4d26cf4c8d99e7cca9d9f"
+    },
+    {
+      "address": "00347374",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "icon_0",
+      "symbol": "-[ImGuiDrawView icon_0]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_icon_0_00347374.c",
+      "size": 16,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "fb985548b192f5ff2d70514272b0ab5b59b838c1a483c24c332762d64849a9b1"
+    },
+    {
+      "address": "00347384",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setIcon_0:",
+      "symbol": "-[ImGuiDrawView setIcon_0:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setIcon_0__00347384.c",
+      "size": 20,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "403d83f138e4aea2f0c2ff07aee225d6b914e542db024d0f8dcfc7b16e2935c6"
+    },
+    {
+      "address": "00347398",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "icon_1",
+      "symbol": "-[ImGuiDrawView icon_1]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_icon_1_00347398.c",
+      "size": 16,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "e81c10941fb8906f1689ce844909fa3d33fd5eeb57b2fbed559a887194d90269"
+    },
+    {
+      "address": "003473a8",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setIcon_1:",
+      "symbol": "-[ImGuiDrawView setIcon_1:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setIcon_1__003473a8.c",
+      "size": 20,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "fc704a49b87d2918802d9be3510939a15048a9149f8d341910ee4ede6db39205"
+    },
+    {
+      "address": "003473bc",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "icon_2",
+      "symbol": "-[ImGuiDrawView icon_2]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_icon_2_003473bc.c",
+      "size": 16,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "9185435e9b795f43c33c4c139cd1114c4078340d4ed32e995f2fff98af234c50"
+    },
+    {
+      "address": "003473cc",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setIcon_2:",
+      "symbol": "-[ImGuiDrawView setIcon_2:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setIcon_2__003473cc.c",
+      "size": 20,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "7c8eafd98e1c687aecc4e9ad46fc4139bf520573b4ea369b46c0e505c768fb43"
+    },
+    {
+      "address": "003473e0",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "icon_3",
+      "symbol": "-[ImGuiDrawView icon_3]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_icon_3_003473e0.c",
+      "size": 16,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "1e64e984b889ddcf68d07f68daa4af6d3865c116a260a9f21746b61ff578ea4b"
+    },
+    {
+      "address": "003473f0",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setIcon_3:",
+      "symbol": "-[ImGuiDrawView setIcon_3:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setIcon_3__003473f0.c",
+      "size": 20,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "c58a3fdd7b3ae84d1afcc20851672f72fbe375c441fbb2c91e6ba7c58fadbeb2"
+    },
+    {
+      "address": "00347404",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "icon_4",
+      "symbol": "-[ImGuiDrawView icon_4]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_icon_4_00347404.c",
+      "size": 16,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "3d1921aee4f35b66ecd6865c4d1fae24cef06b7ce8579b516ef9113c9b6d3d89"
+    },
+    {
+      "address": "00347414",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setIcon_4:",
+      "symbol": "-[ImGuiDrawView setIcon_4:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setIcon_4__00347414.c",
+      "size": 20,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "aed005eddd70235349e340b8fd37284ab7206552c6bdc0a223e443c45e9acbfd"
+    },
+    {
+      "address": "00347428",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "icon_5",
+      "symbol": "-[ImGuiDrawView icon_5]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_icon_5_00347428.c",
+      "size": 16,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "e6b9622a67c4f7d5f5b108f0d66465aca843bb006ce0030ccf239cf363db2e0f"
+    },
+    {
+      "address": "00347438",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setIcon_5:",
+      "symbol": "-[ImGuiDrawView setIcon_5:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setIcon_5__00347438.c",
+      "size": 20,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "746179d98d484012115c11efaa50d71685ee88101c38a2ffe044a8028c94dcc6"
+    },
+    {
+      "address": "0034744c",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "icon_6",
+      "symbol": "-[ImGuiDrawView icon_6]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_icon_6_0034744c.c",
+      "size": 16,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "2b0213c333408eb215953bde662f63832597e5794709437afae8d2da63529bc2"
+    },
+    {
+      "address": "0034745c",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setIcon_6:",
+      "symbol": "-[ImGuiDrawView setIcon_6:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setIcon_6__0034745c.c",
+      "size": 20,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "acc5f0dc585addcb4393a699906c0ea84e5e1ded450043c98696d90b3625f439"
+    },
+    {
+      "address": "00347470",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "icon_7",
+      "symbol": "-[ImGuiDrawView icon_7]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_icon_7_00347470.c",
+      "size": 16,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "9cad7ca7a13d9b33b9fdf63e40d036b4393e3de6a74d0a358a553ce2779283c9"
+    },
+    {
+      "address": "00347480",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setIcon_7:",
+      "symbol": "-[ImGuiDrawView setIcon_7:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setIcon_7__00347480.c",
+      "size": 20,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "c51956c51dc73b4d76685decdcd7b07300ec23bbca49fbd638edf9b37c08e039"
+    },
+    {
+      "address": "00347494",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "icon_8",
+      "symbol": "-[ImGuiDrawView icon_8]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_icon_8_00347494.c",
+      "size": 16,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "82826e85a44e08e1c975ab11d3abdbcafaed8593cc41c719c8b426d57c6c4547"
+    },
+    {
+      "address": "003474a4",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setIcon_8:",
+      "symbol": "-[ImGuiDrawView setIcon_8:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setIcon_8__003474a4.c",
+      "size": 20,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "52b46b4bb2007c01177b97c1dabd4530ebe0091cf46279aa2c3550c4d91aa0b6"
+    },
+    {
+      "address": "003474b8",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "icon_9",
+      "symbol": "-[ImGuiDrawView icon_9]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_icon_9_003474b8.c",
+      "size": 16,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 15,
+      "sourceSha256": "3f3e700ce90a1cbe97fe15756d53695eb8de5c38c32473d1565532333d90651a"
+    },
+    {
+      "address": "003474c8",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": "setIcon_9:",
+      "symbol": "-[ImGuiDrawView setIcon_9:]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView_setIcon_9__003474c8.c",
+      "size": 20,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 17,
+      "sourceSha256": "7be69b5aff468b59ba9a054f5d2d7b60221a345f2418226c79290b4ae897cc8d"
+    },
+    {
+      "address": "003474dc",
+      "class": "ImGuiDrawView",
+      "kind": "-",
+      "name": ".cxx_destruct",
+      "symbol": "-[ImGuiDrawView .cxx_destruct]",
+      "kindLabel": "instance method",
+      "file": "ImGuiDrawView__cxx_destruct_003474dc.c",
+      "size": 404,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 35,
+      "sourceSha256": "ac8cc57bcc030957532ef0888470e442d4a01f16d6854b9ba38a0c70f05ba546"
+    },
+    {
+      "address": "0034cd04",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_0034cd04",
+      "symbol": "FUN_0034cd04",
+      "kindLabel": "function",
+      "file": "FUN_0034cd04_0034cd04.c",
+      "size": 1436,
+      "callers": [],
+      "keywords": [
+        "Skin:Kill Notification Skin",
+        "skin:##kill-notification-skin",
+        "Skin:Button Skin",
+        "skin:##button-skin",
+        "Skin:Minion Skin",
+        "skin:##minion-skin"
+      ],
+      "tags": [
+        "skin"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 300,
+      "sourceSha256": "39c9f72f78b1efc442c9ff63940da470077fbe4f6921c400e7e7d8a0e286e508"
+    },
+    {
+      "address": "0034dd94",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_0034dd94",
+      "symbol": "FUN_0034dd94",
+      "kindLabel": "function",
+      "file": "FUN_0034dd94_0034dd94.c",
+      "size": 1236,
+      "callers": [
+        "drawInMTKView:"
+      ],
+      "keywords": [
+        "aim:##enable-aimbot-animation",
+        "aim:##enable-aimbot",
+        "Aim:Show Aim Button"
+      ],
+      "tags": [
+        "aim"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 124,
+      "sourceSha256": "dd5cabd1935c004263594df64e666e71e068358dbeb389633a3c32fa4a1a8e32"
+    },
+    {
+      "address": "0034e2b4",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_0034e2b4",
+      "symbol": "FUN_0034e2b4",
+      "kindLabel": "function",
+      "file": "FUN_0034e2b4_0034e2b4.c",
+      "size": 548,
+      "callers": [
+        "FUN_0034dd94"
+      ],
+      "keywords": [
+        "aim:##aim-line-color",
+        "aim:##aim-line-color-picker",
+        "Aim:Aim Line Color"
+      ],
+      "tags": [
+        "aim"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 85,
+      "sourceSha256": "67ccb9181d27cdac7ba3e96797c8b732e6a748768011cfee3585816e6be0abdf"
+    },
+    {
+      "address": "0034f384",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_0034f384",
+      "symbol": "FUN_0034f384",
+      "kindLabel": "function",
+      "file": "FUN_0034f384_0034f384.c",
+      "size": 280,
+      "callers": [
+        "drawInMTKView:"
+      ],
+      "keywords": [
+        "SAVAGE:##SAVAGEWIZARD-menu"
+      ],
+      "tags": [
+        "menu"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 55,
+      "sourceSha256": "81fe8ce5bb543ae4b657f6b1f9068f4ea536b01d84664376de75ec4064a376ae"
+    },
+    {
+      "address": "003501f4",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_003501f4",
+      "symbol": "FUN_003501f4",
+      "kindLabel": "function",
+      "file": "FUN_003501f4_003501f4.c",
+      "size": 168,
+      "callers": [
+        "drawInMTKView:"
+      ],
+      "keywords": [
+        "SAVAGE:##SAVAGEWIZARD-content"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 36,
+      "sourceSha256": "7c3baead7f613cb4a0003612f478cd3bd93e2b6ee5fe00b76ab2f0751e0aae9f"
+    },
+    {
+      "address": "003502b0",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_003502b0",
+      "symbol": "FUN_003502b0",
+      "kindLabel": "function",
+      "file": "FUN_003502b0_003502b0.c",
+      "size": 732,
+      "callers": [
+        "FUN_00351d60"
+      ],
+      "keywords": [
+        "SAVAGE:SAVAGEWIZARD VIP"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 83,
+      "sourceSha256": "ab0587ed508b76d75e4523165406ec4aa449562608df3abacdda6c80e0fca8e7"
+    },
+    {
+      "address": "0035058c",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_0035058c",
+      "symbol": "FUN_0035058c",
+      "kindLabel": "function",
+      "file": "FUN_0035058c_0035058c.c",
+      "size": 2912,
+      "callers": [
+        "drawInMTKView:"
+      ],
+      "keywords": [
+        "SAVAGE:SAVAGEWIZARD VIP"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 374,
+      "sourceSha256": "45cdf161e1f93686c520b1a1c39857548bd6fdaa180049d4072d2eb6ebabdadc"
+    },
+    {
+      "address": "00351160",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_00351160",
+      "symbol": "FUN_00351160",
+      "kindLabel": "function",
+      "file": "FUN_00351160_00351160.c",
+      "size": 2776,
+      "callers": [
+        "FUN_0035058c",
+        "FUN_00351d60"
+      ],
+      "keywords": [
+        "SAVAGE:SAVAGEWIZARD VIP",
+        "ESP:PLAY RESPONSIBLY AND RESPECT OTHERS"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 274,
+      "sourceSha256": "1895e78120cee3485d6f9c08367d05fa2a31fb756236b5159fe0d053211f895f"
+    },
+    {
+      "address": "00352700",
+      "class": "Global",
+      "kind": "",
+      "name": "FUN_00352700",
+      "symbol": "FUN_00352700",
+      "kindLabel": "function",
+      "file": "FUN_00352700_00352700.c",
+      "size": 1252,
+      "callers": [
+        "drawInMTKView:"
+      ],
+      "keywords": [
+        "SAVAGE:%s, SAVAGEWIZARD"
+      ],
+      "tags": [
+        "auto"
+      ],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 202,
+      "sourceSha256": "5ed1be5c2d8bdfa498f92eb9dc54bdfe044ce77c978a399bbda4c69bf3109721"
+    },
+    {
+      "address": "00354030",
+      "class": "VideoSanh",
+      "kind": "+",
+      "name": "layVideo",
+      "symbol": "+[VideoSanh layVideo]",
+      "kindLabel": "class method",
+      "file": "VideoSanh_cls_layVideo_00354030.c",
+      "size": 396,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 42,
+      "sourceSha256": "9bd6e159ad4837ca50224c7a527589ea756d7a49126376dcfde8e0212784e3c6"
+    },
+    {
+      "address": "003541bc",
+      "class": "VideoSanh",
+      "kind": "+",
+      "name": "imagePickerController:didFinishPickingMediaWithInfo:",
+      "symbol": "+[VideoSanh imagePickerController:didFinishPickingMediaWithInfo:]",
+      "kindLabel": "class method",
+      "file": "VideoSanh_cls_imagePickerController_didFinishPickingMediaWithInfo__003541bc.c",
+      "size": 520,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 54,
+      "sourceSha256": "a373b20628add7720473f6af3a811231c52f013ba62278ff5b3bb3e3df8dc8d1"
+    },
+    {
+      "address": "0035442c",
+      "class": "VideoSanh",
+      "kind": "+",
+      "name": "xulyVideo",
+      "symbol": "+[VideoSanh xulyVideo]",
+      "kindLabel": "class method",
+      "file": "VideoSanh_cls_xulyVideo_0035442c.c",
+      "size": 364,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 46,
+      "sourceSha256": "926f31137677a5b0c526d789dfbed760ead8a54f457d4767d35ab0ac21be2611"
+    },
+    {
+      "address": "00354c3c",
+      "class": "VideoSanh",
+      "kind": "+",
+      "name": "backupVideo",
+      "symbol": "+[VideoSanh backupVideo]",
+      "kindLabel": "class method",
+      "file": "VideoSanh_cls_backupVideo_00354c3c.c",
+      "size": 872,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 82,
+      "sourceSha256": "8fe80b6e969c22345a3c2234945835d5a93459cb19fcff34931f976fef3e7b35"
+    },
+    {
+      "address": "0035523c",
+      "class": "VideoSanh",
+      "kind": "+",
+      "name": "showAlertWithTitle:message:",
+      "symbol": "+[VideoSanh showAlertWithTitle:message:]",
+      "kindLabel": "class method",
+      "file": "VideoSanh_cls_showAlertWithTitle_message__0035523c.c",
+      "size": 288,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "objc-method-list",
+      "lines": 34,
+      "sourceSha256": "de98f8c38c44d5b461ea8e86305fc3522a52d0b8034b7ddc71eeef4c7f61824a"
+    },
+    {
+      "address": "00355474",
+      "class": "main",
+      "kind": "",
+      "name": "modlink",
+      "symbol": "main :: modlink",
+      "kindLabel": "method",
+      "file": "modlink_00355474.c",
+      "size": 484,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 57,
+      "sourceSha256": "ba0fd95c989b64542170a05732095fc207070ddd6dc316051a0a4316c53e00a8"
+    },
+    {
+      "address": "00356a00",
+      "class": "main",
+      "kind": "",
+      "name": "modSuccess",
+      "symbol": "main :: modSuccess",
+      "kindLabel": "method",
+      "file": "modSuccess_00356a00.c",
+      "size": 308,
+      "callers": [
+        "handleZipFileAtURL:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 35,
+      "sourceSha256": "2cbc554f3fd021fde835b040e8eddad1df302d8f45d564e7944d322481b2b02e"
+    },
+    {
+      "address": "003570b4",
+      "class": "main",
+      "kind": "",
+      "name": "modbackup",
+      "symbol": "main :: modbackup",
+      "kindLabel": "method",
+      "file": "modbackup_003570b4.c",
+      "size": 312,
+      "callers": [
+        "documentPicker:didPickDocumentsAtURLs:"
+      ],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 38,
+      "sourceSha256": "c645db6346f9ef3de373b7203e8045474c627becba6a183fdc13ac7b11583eb7"
+    },
+    {
+      "address": "003571ec",
+      "class": "main",
+      "kind": "",
+      "name": "clearmod",
+      "symbol": "main :: clearmod",
+      "kindLabel": "method",
+      "file": "clearmod_003571ec.c",
+      "size": 912,
+      "callers": [],
+      "keywords": [],
+      "tags": [],
+      "menuIndexed": false,
+      "provenance": "ghidra-function",
+      "lines": 83,
+      "sourceSha256": "c931491ad8914eba999f0d6bde271c7ba95c0d0967f8ab1ce8ac93dd0cee2b4c"
+    },
+    {
+      "address": "00357a30",
+      "class": "SSZipArchive",
+      "kind": "",
+      "name": "unzipFileAtPath:toDestination:preserveAttributes:overwrite:password:error:delegate:progressHandler:completionHandler:",
+      "symbol": "SSZipArchive :: unzipFileAtPath:toDestination:preserveAttributes:overwrite:password:error:delegate:progressHandler:completionHandler:",
+      "kindLabel": "method",
+      "file": "unzipFileAtPath_toDestination_preserveAttributes_overwrite_password_error_delegate_progres_00357a30.c",
+      "size": 5548,
+      "callers": [
+        "unzipFileAtPath:toDestination:overwrite:password:error:",
+        "unzipFileAtPath:toDestination:delegate:",
+        "unzipFileAtPath:toDestination:overwrite:password:error:delegate:",
+        "unzipFileAtPath:toDestination:overwrite:password:progressHandler:completionHandler:",
+        "unzipFileAtPath:toDestination:progressHandler:completionHandler:",
+        "unzipFileAtPath:toDestination:preserveAttributes:overwrite:password:error:delegate:"
+      ],
+      "keywords": [
+        "esp:respondsToSelector:"
+      ],
+      "tags": [],
+      "menuIndexed": true,
+      "provenance": "ghidra-function",
+      "lines": 726,
+      "sourceSha256": "6a22d04501f6b5acc6c851fb4fe819190887509b459d7344eac0162d356fe8df"
+    }
+  ]
+}
