@@ -1,0 +1,8 @@
+
+# Large binaries
+work/agents/
+src/il2cpp/
+*.ipa
+*.bin
+*.dylib
+extracted/
