@@ -1,31 +1,23 @@
 #include "swizzle_draw.h"
-#include "../swizzle.h"
 #include "../log.h"
 
 #import <Foundation/Foundation.h>
+#import <objc/runtime.h>
 
-// ImGuiDrawView lives in AWSS3 and is not linked here, so it is declared locally.
-// Categories need a real @interface (a @class forward declaration is not enough).
-@interface ImGuiDrawView : NSObject
-- (void)drawInMTKView:(id)view;
-@end
+// Original IMP saved here so the hook can call through.
+static IMP gOrigDrawInMTKView = nullptr;
 
-@interface ImGuiDrawView (WZHook)
-- (void)wz_drawInMTKView:(id)view;
-@end
-
-@implementation ImGuiDrawView (WZHook)
-- (void)wz_drawInMTKView:(id)view {
-    // Selectors are already exchanged, so this call runs the original implementation.
-    [self wz_drawInMTKView:view];
+static void wz_drawInMTKView(id self, SEL _cmd, id view) {
+    if (gOrigDrawInMTKView) ((void(*)(id,SEL,id))gOrigDrawInMTKView)(self, _cmd, view);
     WZHOOK_INFO("draw frame hooked");
 }
-@end
 
 bool feature_swizzle_draw_install(void) {
     Class cls = objc_getClass("ImGuiDrawView");
-    if (!cls) { WZHOOK_ERROR("ImGuiDrawView not found — AWSS3 not loaded yet?"); return false; }
-    return swizzle_method(cls,
-        @selector(drawInMTKView:),
-        @selector(wz_drawInMTKView:));
+    if (!cls) { WZHOOK_ERROR("ImGuiDrawView not found"); return false; }
+    SEL sel = @selector(drawInMTKView:);
+    Method m = class_getInstanceMethod(cls, sel);
+    if (!m) { WZHOOK_ERROR("drawInMTKView: not found"); return false; }
+    gOrigDrawInMTKView = method_setImplementation(m, (IMP)wz_drawInMTKView);
+    return true;
 }
