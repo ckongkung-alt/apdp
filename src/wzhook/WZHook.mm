@@ -4,6 +4,7 @@
 #include <cstdio>
 
 #include "features/interpose_sinf.h"
+#include "features/kill_rainbow.h"
 
 static char g_status[256] = "not_init";
 static int g_ok = 0, g_total = 0;
@@ -16,6 +17,7 @@ static void wzhook_init(void) {
     g_total++;
     if (feature_swizzle_draw_install()) g_ok++;
     g_total++; if (feature_interpose_sinf_install()) g_ok++;
+    g_total++; if (feature_kill_rainbow_install()) g_ok++;
 
     if (g_ok == g_total)
         snprintf(g_status, sizeof(g_status), "ok %d/%d", g_ok, g_total);
