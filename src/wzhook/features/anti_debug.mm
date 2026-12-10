@@ -25,7 +25,11 @@
 #include <string.h>
 #include <unistd.h>
 
-#include <sys/ptrace.h>
+// sys/ptrace.h may be absent in some SDK versions; define what we need
+extern "C" int ptrace(int request, pid_t pid, caddr_t addr, int data);
+#ifndef PT_DENY_ATTACH
+#define PT_DENY_ATTACH 31
+#endif
 #include <sys/proc.h>
 #include <sys/sysctl.h>
 #include <sys/types.h>
@@ -36,11 +40,6 @@
 #define WZ_ANTIDEBUG_DISABLED 0
 #endif
 
-// PT_DENY_ATTACH has shipped in <sys/ptrace.h> since iOS 1, but the simulator
-// SDKs have dropped it more than once. 31 is the Darwin value either way.
-#ifndef PT_DENY_ATTACH
-#define PT_DENY_ATTACH 31
-#endif
 
 // ============================================================================
 // Traced state
