@@ -28,7 +28,7 @@ clang++ $COMMON \
   -shared -fPIC \
   -install_name "@rpath/WZHook.framework/WZHook" \
   "${SRCS[@]}" work/imgui_impl_metal.o \
-  -framework Foundation -framework Metal -framework MetalKit -lobjc \
+  -framework Foundation -framework UIKit -framework Metal -framework MetalKit -lobjc \
   -o "$OUT"
 
 strip -x "$OUT"
