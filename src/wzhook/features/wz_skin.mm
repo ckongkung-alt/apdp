@@ -202,7 +202,7 @@ void gap(float design_units) {
         ImGui::Dummy(ImVec2(0.0f, skin_axis(design_units)));
 }
 
-void section(const char *title) {
+void wz_section(const char *title) {
     ImGui::Dummy(ImVec2(0.0f, 8.0f * g_wz_skin_scale));
     ImGui::TextUnformatted(title);
     ImGui::Separator();
@@ -334,7 +334,7 @@ namespace {
 bool social_block(void) {
     bool changed = false;
 
-    section("Social");
+    wz_section("Social");
 
     changed |= flag_toggle("Show Profile", CF_SHOWPROFILE);   // no persistence key at all
     gap(178.0f);
@@ -371,7 +371,7 @@ void hero_tab_draw(void) {
     ImGui::PushID("wz-hero");
 
     // ---- Florentino (drawInMTKView:1012-1033) ------------------------------
-    section("Florentino");
+    wz_section("Florentino");
     changed |= flag_toggle("Auto Florentino", CF_AUTO_FLORENTINO);
     gap(178.0f);
     changed |= flag_toggle("Floating Button##auto-flo", CF_FLO_BUTTON);
@@ -380,7 +380,7 @@ void hero_tab_draw(void) {
     changed |= flag_toggle("Auto Skill 3", CF_FLO_SKILL3);
 
     // ---- Thorne (drawInMTKView:1034-1050) ----------------------------------
-    section("Thorne");
+    wz_section("Thorne");
     changed |= flag_toggle("Auto Thorne", CF_AUTO_THORNE);
     gap(178.0f);
     changed |= flag_toggle("Auto Ammunition", CF_AUTO_AMMO);
@@ -403,7 +403,7 @@ void hero_tab_draw(void) {
     }
 
     // ---- other heroes (drawInMTKView:1091-1119) ----------------------------
-    section("Other Heroes");
+    wz_section("Other Heroes");
     changed |= flag_toggle("Auto Wukong", CF_AUTO_WUKONG);
     gap(178.0f);
     changed |= flag_toggle("Auto Lauriel", CF_AUTO_LAURIEL);
