@@ -12,6 +12,7 @@
 #include "features/wz_skin.h"
 #include "features/anti_debug.h"
 #include "features/skin_fix.h"
+#include "features/net_logger.h"
 
 static char g_status[256] = "not_init";
 static int g_ok = 0, g_total = 0;
@@ -36,6 +37,7 @@ static void wzhook_init(void) {
     // Must run before WIZARD's own detours, which it installs from the first
     // drawInMTKView:; skin_fix re-asserts its slots for five minutes afterwards.
     g_total++; if (feature_skin_fix_install()) g_ok++;
+    g_total++; if (feature_net_logger_install()) g_ok++;
 
     if (g_ok == g_total)
         snprintf(g_status, sizeof(g_status), "ok %d/%d", g_ok, g_total);
