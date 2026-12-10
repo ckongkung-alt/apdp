@@ -6,3 +6,26 @@ src/il2cpp/
 *.bin
 *.dylib
 extracted/
+
+# Sensitive / credentials
+KEY-MATERIAL.md
+PLAN-key.md
+
+# Third-party source (not ours to distribute)
+SAVAGEWIZARD-*.zip
+
+# Build artifacts
+a.out
+__pycache__/
+*.pyc
+
+# Misc local
+work/
+founder/
+gmailgen/
+handoff.ps1
+report/
+tools/
+hero_structs.h
+plan-ipa.md
+REPORT.md
