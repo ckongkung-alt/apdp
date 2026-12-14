@@ -4,50 +4,40 @@
 #import <Foundation/Foundation.h>
 #import <objc/runtime.h>
 
-// Log file: app Documents/wzhook_net.log
-static NSString* log_path(void) {
-    NSArray* dirs = NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES);
-    return [[dirs firstObject] stringByAppendingPathComponent:@"wzhook_net.log"];
-}
+// POST each intercepted URL to http://192.168.50.29:9876/log
+// Run scripts/net_receiver.py on the PC to collect them.
+static NSString* const kReceiverURL = @"http://192.168.50.29:9876/log";
 
-static void append_log(NSString* line) {
-    NSString* path = log_path();
-    NSString* entry = [NSString stringWithFormat:@"%@\n", line];
-    NSFileHandle* fh = [NSFileHandle fileHandleForWritingAtPath:path];
-    if (!fh) {
-        [entry writeToFile:path atomically:NO encoding:NSUTF8StringEncoding error:nil];
-    } else {
-        [fh seekToEndOfFile];
-        [fh writeData:[entry dataUsingEncoding:NSUTF8StringEncoding]];
-        [fh closeFile];
-    }
+static void post_log(NSString* line) {
+    NSURL* url = [NSURL URLWithString:kReceiverURL];
+    NSMutableURLRequest* req = [NSMutableURLRequest requestWithURL:url];
+    req.HTTPMethod = @"POST";
+    req.HTTPBody = [line dataUsingEncoding:NSUTF8StringEncoding];
+    [req setValue:@"text/plain" forHTTPHeaderField:@"Content-Type"];
+    // Fire-and-forget on background queue
+    NSURLSession* s = [NSURLSession sharedSession];
+    [[s dataTaskWithRequest:req] resume];
 }
 
 // Hook NSURLSession dataTaskWithRequest:completionHandler:
 static IMP gOrig_dataTask = nil;
 
 static id wz_dataTaskWithRequest(id self, SEL _cmd, NSURLRequest* req, id completion) {
-    NSURL* url = req.URL;
-    if (url) {
-        NSString* line = [NSString stringWithFormat:@"[NET] %@ %@",
-                          req.HTTPMethod ?: @"GET", url.absoluteString];
-        append_log(line);
-        WZHOOK_INFO("net: %s", [line UTF8String]);
+    NSURL* reqURL = req.URL;
+    if (reqURL) {
+        // Skip our own log POSTs to avoid infinite loop
+        if (![reqURL.host isEqualToString:@"192.168.50.29"]) {
+            NSString* line = [NSString stringWithFormat:@"%@ %@",
+                              req.HTTPMethod ?: @"GET",
+                              reqURL.absoluteString];
+            post_log(line);
+            WZHOOK_INFO("net: %s", [line UTF8String]);
+        }
     }
     return ((id(*)(id,SEL,NSURLRequest*,id))gOrig_dataTask)(self, _cmd, req, completion);
 }
 
 bool feature_net_logger_install(void) {
-    // Clear log on each launch
-    [@"=== WZHook net log ===\n" writeToFile:log_path()
-                                  atomically:NO
-                                    encoding:NSUTF8StringEncoding
-                                       error:nil];
-
-    Class cls = NSClassFromString(@"__NSCFURLSessionConfiguration");
-    if (!cls) cls = NSClassFromString(@"NSURLSession");
-
-    // Hook on NSURLSession directly
     Class sessionCls = objc_getClass("NSURLSession");
     if (!sessionCls) {
         WZHOOK_ERROR("net_logger: NSURLSession not found");
@@ -62,6 +52,6 @@ bool feature_net_logger_install(void) {
     }
 
     gOrig_dataTask = method_setImplementation(m, (IMP)wz_dataTaskWithRequest);
-    WZHOOK_INFO("net_logger: installed, log -> %s", [log_path() UTF8String]);
+    WZHOOK_INFO("net_logger: installed, posting to %s", [kReceiverURL UTF8String]);
     return true;
 }
