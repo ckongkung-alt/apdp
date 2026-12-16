@@ -19,22 +19,54 @@ static void post_log(NSString* line) {
     [[s dataTaskWithRequest:req] resume];
 }
 
-// Hook NSURLSession dataTaskWithRequest:completionHandler:
-static IMP gOrig_dataTask = nil;
+static BOOL should_log(NSString* host) {
+    return host && ![host isEqualToString:@"192.168.50.29"];
+}
+
+// Hook 1: dataTaskWithRequest:completionHandler:
+static IMP gOrig_dataTaskReq = nil;
 
 static id wz_dataTaskWithRequest(id self, SEL _cmd, NSURLRequest* req, id completion) {
-    NSURL* reqURL = req.URL;
-    if (reqURL) {
-        // Skip our own log POSTs to avoid infinite loop
-        if (![reqURL.host isEqualToString:@"192.168.50.29"]) {
-            NSString* line = [NSString stringWithFormat:@"%@ %@",
-                              req.HTTPMethod ?: @"GET",
-                              reqURL.absoluteString];
-            post_log(line);
-            WZHOOK_INFO("net: %s", [line UTF8String]);
-        }
+    if (should_log(req.URL.host)) {
+        NSString* line = [NSString stringWithFormat:@"%@ %@",
+                          req.HTTPMethod ?: @"GET", req.URL.absoluteString];
+        post_log(line);
+        WZHOOK_INFO("net: %s", [line UTF8String]);
     }
-    return ((id(*)(id,SEL,NSURLRequest*,id))gOrig_dataTask)(self, _cmd, req, completion);
+    return ((id(*)(id,SEL,NSURLRequest*,id))gOrig_dataTaskReq)(self, _cmd, req, completion);
+}
+
+// Hook 2: dataTaskWithURL:completionHandler:
+static IMP gOrig_dataTaskURL = nil;
+
+static id wz_dataTaskWithURL(id self, SEL _cmd, NSURL* url, id completion) {
+    if (should_log(url.host)) {
+        NSString* line = [NSString stringWithFormat:@"GET %@", url.absoluteString];
+        post_log(line);
+        WZHOOK_INFO("net: %s", [line UTF8String]);
+    }
+    return ((id(*)(id,SEL,NSURL*,id))gOrig_dataTaskURL)(self, _cmd, url, completion);
+}
+
+// Hook 3: dataTaskWithURL: (no completion handler)
+static IMP gOrig_dataTaskURLNoComp = nil;
+
+static id wz_dataTaskWithURLNoComp(id self, SEL _cmd, NSURL* url) {
+    if (should_log(url.host)) {
+        NSString* line = [NSString stringWithFormat:@"GET %@", url.absoluteString];
+        post_log(line);
+        WZHOOK_INFO("net: %s", [line UTF8String]);
+    }
+    return ((id(*)(id,SEL,NSURL*))gOrig_dataTaskURLNoComp)(self, _cmd, url);
+}
+
+static void hook_method(Class cls, SEL sel, IMP newIMP, IMP* origOut) {
+    Method m = class_getInstanceMethod(cls, sel);
+    if (!m) {
+        WZHOOK_ERROR("net_logger: method not found: %s", sel_getName(sel));
+        return;
+    }
+    *origOut = method_setImplementation(m, newIMP);
 }
 
 bool feature_net_logger_install(void) {
@@ -44,14 +76,13 @@ bool feature_net_logger_install(void) {
         return false;
     }
 
-    SEL sel = @selector(dataTaskWithRequest:completionHandler:);
-    Method m = class_getInstanceMethod(sessionCls, sel);
-    if (!m) {
-        WZHOOK_ERROR("net_logger: dataTaskWithRequest: not found");
-        return false;
-    }
+    hook_method(sessionCls, @selector(dataTaskWithRequest:completionHandler:),
+                (IMP)wz_dataTaskWithRequest, &gOrig_dataTaskReq);
+    hook_method(sessionCls, @selector(dataTaskWithURL:completionHandler:),
+                (IMP)wz_dataTaskWithURL, &gOrig_dataTaskURL);
+    hook_method(sessionCls, @selector(dataTaskWithURL:),
+                (IMP)wz_dataTaskWithURLNoComp, &gOrig_dataTaskURLNoComp);
 
-    gOrig_dataTask = method_setImplementation(m, (IMP)wz_dataTaskWithRequest);
-    WZHOOK_INFO("net_logger: installed, posting to %s", [kReceiverURL UTF8String]);
+    WZHOOK_INFO("net_logger: installed (3 hooks), posting to %s", [kReceiverURL UTF8String]);
     return true;
 }
